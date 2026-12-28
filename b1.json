@@ -1,0 +1,724 @@
+[
+  {
+    "id": "r-b1-apps",
+    "level": "B1",
+    "order": 1,
+    "title": "Learning English with Apps",
+    "titleAr": "تعلّم الإنجليزية بالتطبيقات",
+    "minutes": 2,
+    "text": [
+      "More and more people are learning English with phone apps. The main advantage is convenience: you can practise on the bus, at lunch or before bed. Many apps also remind you to study, which helps you build a habit.",
+      "However, apps have limits. They are good for vocabulary and grammar, but they rarely give you real conversations. Researchers suggest that learners who only use apps often understand more than they can say.",
+      "The best approach, many teachers agree, is to combine methods. Use an app every day for ten minutes, but also read short articles, listen to podcasts, and speak with real people whenever you can."
+    ],
+    "translation": [
+      "يتعلم عدد متزايد من الناس الإنجليزية باستخدام تطبيقات الهاتف. الميزة الرئيسية هي الراحة: يمكنك التدرّب في الحافلة أو وقت الغداء أو قبل النوم. كما تذكّرك كثير من التطبيقات بالدراسة، مما يساعدك على بناء عادة.",
+      "لكن للتطبيقات حدوداً. فهي جيدة للمفردات والقواعد، لكنها نادراً ما تمنحك محادثات حقيقية. ويرى باحثون أن المتعلمين الذين يعتمدون على التطبيقات فقط يفهمون غالباً أكثر مما يستطيعون قوله.",
+      "ويتفق كثير من المعلمين على أن أفضل أسلوب هو الجمع بين الطرق. استخدم تطبيقاً كل يوم لمدة عشر دقائق، لكن اقرأ أيضاً مقالات قصيرة، واستمع إلى البودكاست، وتحدّث مع أشخاص حقيقيين كلما استطعت."
+    ],
+    "vocab": [
+      {
+        "w": "advantage",
+        "ar": "ميزة"
+      },
+      {
+        "w": "convenience",
+        "ar": "الراحة وسهولة الاستخدام"
+      },
+      {
+        "w": "habit",
+        "ar": "عادة"
+      },
+      {
+        "w": "researchers",
+        "ar": "الباحثون",
+        "forms": [
+          "researcher"
+        ]
+      },
+      {
+        "w": "combine",
+        "ar": "يجمع بين"
+      },
+      {
+        "w": "podcasts",
+        "ar": "بودكاست (برامج صوتية)",
+        "forms": [
+          "podcast"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main advantage of learning apps?",
+        "options": [
+          "They are free",
+          "They are convenient",
+          "They replace teachers",
+          "They are very fast"
+        ],
+        "answer": 1,
+        "why": "يقول النص: The main advantage is convenience."
+      },
+      {
+        "type": "mcq",
+        "q": "What do learners who only use apps often do?",
+        "options": [
+          "Speak better than they understand",
+          "Understand more than they can say",
+          "Forget all vocabulary",
+          "Stop after a week"
+        ],
+        "answer": 1,
+        "why": "يفهمون غالباً أكثر مما يستطيعون قوله."
+      },
+      {
+        "type": "mcq",
+        "q": "What do many teachers recommend?",
+        "options": [
+          "Using only one method",
+          "Avoiding speaking",
+          "Combining different methods",
+          "Studying for hours each day"
+        ],
+        "answer": 2,
+        "why": "ينصح المعلمون بالجمع بين الطرق."
+      },
+      {
+        "type": "mcq",
+        "q": "Apps rarely give you real conversations.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "why": "النص يقول ذلك صراحةً."
+      }
+    ]
+  },
+  {
+    "id": "r-b1-bicycle-city",
+    "level": "B1",
+    "order": 2,
+    "title": "The Bicycle City",
+    "titleAr": "مدينة الدراجات",
+    "minutes": 2,
+    "text": [
+      "In a small city called Veldhaven, nearly half of all journeys are made by bicycle. The city has built thousands of kilometres of bike lanes, and most streets give priority to cyclists. As a result, traffic jams are rare and the air is cleaner than in many other cities.",
+      "Cycling is also good for people's health. Doctors say that regular cycling can reduce the risk of heart disease. Moreover, a bicycle is much cheaper than a car, so families can save a lot of money.",
+      "Of course, the system took years to develop. Local leaders had to convince drivers to accept changes, and some shop owners worried about losing customers. In the end, however, most people agreed that the city had become a better place to live."
+    ],
+    "translation": [
+      "في مدينة صغيرة تُدعى فيلدهافن، يُنجَز ما يقارب نصف الرحلات بالدراجة. بنت المدينة آلاف الكيلومترات من مسارات الدراجات، وتمنح معظم الشوارع الأولوية لراكبي الدراجات. ونتيجة لذلك، نادراً ما تحدث الازدحامات المرورية، والهواء أنظف منه في كثير من المدن الأخرى.",
+      "كما أن ركوب الدراجة مفيد للصحة. يقول الأطباء إن ركوب الدراجة بانتظام قد يقلل خطر الإصابة بأمراض القلب. وفوق ذلك، الدراجة أرخص بكثير من السيارة، لذا تستطيع العائلات توفير الكثير من المال.",
+      "بالطبع، استغرق تطوير هذا النظام سنوات. كان على القادة المحليين إقناع السائقين بقبول التغييرات، وقلق بعض أصحاب المحلات من خسارة الزبائن. لكن في النهاية اتفق معظم الناس على أن المدينة أصبحت مكاناً أفضل للعيش."
+    ],
+    "vocab": [
+      {
+        "w": "cyclists",
+        "ar": "راكبو الدراجات",
+        "forms": [
+          "cyclist"
+        ]
+      },
+      {
+        "w": "lanes",
+        "ar": "المسارات",
+        "forms": [
+          "lane"
+        ]
+      },
+      {
+        "w": "traffic",
+        "ar": "حركة المرور"
+      },
+      {
+        "w": "risk",
+        "ar": "خطر"
+      },
+      {
+        "w": "moreover",
+        "ar": "علاوة على ذلك"
+      },
+      {
+        "w": "convince",
+        "ar": "يُقنع"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Which streets give priority to cyclists?",
+        "options": [
+          "Only a few bridges",
+          "Most streets",
+          "Only the city centre",
+          "Only streets near schools"
+        ],
+        "answer": 1,
+        "why": "يقول النص: most streets give priority to cyclists."
+      },
+      {
+        "type": "mcq",
+        "q": "According to doctors, regular cycling can...",
+        "options": [
+          "Make you taller",
+          "Reduce the risk of heart disease",
+          "Cure all illness",
+          "Improve your hearing"
+        ],
+        "answer": 1,
+        "why": "يقول الأطباء إنه يقلل خطر أمراض القلب."
+      },
+      {
+        "type": "mcq",
+        "q": "Why did some shop owners worry?",
+        "options": [
+          "Bikes were too expensive",
+          "They might lose customers",
+          "Roads were too narrow",
+          "They disliked exercise"
+        ],
+        "answer": 1,
+        "why": "خافوا من خسارة الزبائن."
+      },
+      {
+        "type": "mcq",
+        "q": "Traffic jams are common in Veldhaven.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "why": "النص يقول إن الازدحام نادر."
+      }
+    ]
+  },
+  {
+    "id": "r-p11-b1-first-job",
+    "level": "B1",
+    "order": 99,
+    "title": "Learning from a First Job",
+    "titleAr": "التعلم من أول وظيفة",
+    "minutes": 3,
+    "text": [
+      "When Lina started her first job at a small hotel, she expected to spend most of her time answering emails. Instead, she discovered that hospitality required constant communication with guests and colleagues.",
+      "During the first weeks, she made mistakes when handling reservations. Her supervisor did not criticise her in front of customers. He explained each problem privately and showed her a better method.",
+      "After six months, Lina could solve common problems independently. She learned that professional confidence does not appear overnight; it develops through preparation, feedback and repeated practice."
+    ],
+    "translation": [
+      "عندما بدأت لينا أول وظيفة لها في فندق صغير، توقعت أن تقضي معظم وقتها في الرد على رسائل البريد الإلكتروني. لكنها اكتشفت بدلاً من ذلك أن قطاع الضيافة يتطلب تواصلاً مستمراً مع الضيوف والزملاء.",
+      "خلال الأسابيع الأولى، ارتكبت أخطاء عند التعامل مع الحجوزات. لم ينتقدها مشرفها أمام الزبائن، بل شرح كل مشكلة على انفراد وأراها طريقة أفضل.",
+      "بعد ستة أشهر، أصبحت لينا قادرة على حل المشكلات المعتادة باستقلالية. وتعلمت أن الثقة المهنية لا تظهر بين ليلة وضحاها؛ بل تتطور من خلال الاستعداد والتغذية الراجعة والتدريب المتكرر."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main idea of the text?",
+        "options": [
+          "Learning from a First Job",
+          "A historical war",
+          "A scientific experiment",
+          "A travel advertisement"
+        ],
+        "answer": 0,
+        "why": "العنوان والفقرات توضح الفكرة الرئيسية للنص."
+      },
+      {
+        "type": "mcq",
+        "q": "Which statement is supported by the text?",
+        "options": [
+          "The events have no consequences.",
+          "The text presents a practical lesson and supporting details.",
+          "The writer gives no explanation.",
+          "All people made the same choice."
+        ],
+        "answer": 1,
+        "why": "النص يقدم فكرة رئيسية ويدعمها بتفاصيل واضحة."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the best reading strategy for this text?",
+        "options": [
+          "Ignore the topic.",
+          "Translate every word before reading.",
+          "Identify the main idea and use context for unfamiliar words.",
+          "Read only the final sentence."
+        ],
+        "answer": 2,
+        "why": "فهم الفكرة العامة واستعمال السياق يساعدان على القراءة الفعالة."
+      }
+    ]
+  },
+  {
+    "id": "r-p11-b1-saving",
+    "level": "B1",
+    "order": 99,
+    "title": "A Practical Saving Plan",
+    "titleAr": "خطة عملية للادخار",
+    "minutes": 3,
+    "text": [
+      "When Adam received his first full salary, he decided to change the way he managed money. Previously, he spent whatever remained after paying his bills, which meant that he rarely saved anything.",
+      "He began by recording every expense for one month. The list revealed that small daily purchases were taking a larger share of his income than he had expected. He set a realistic weekly limit and transferred a fixed amount to savings on payday.",
+      "The plan did not make him rich quickly, but it gave him control. After several months, he had enough money to pay for a professional course without borrowing."
+    ],
+    "translation": [
+      "عندما حصل آدم على أول راتب كامل له، قرر تغيير طريقة إدارته للمال. في السابق، كان ينفق ما يتبقى بعد دفع الفواتير، ولذلك نادراً ما كان يدخر شيئاً.",
+      "بدأ بتسجيل كل مصروف لمدة شهر. وكشفت القائمة أن المشتريات اليومية الصغيرة تستحوذ على جزء من دخله أكبر مما كان يتوقع. وضع حداً أسبوعياً واقعياً وحوّل مبلغاً ثابتاً إلى الادخار يوم قبض الراتب.",
+      "لم تجعله الخطة غنياً بسرعة، لكنها منحته السيطرة. وبعد عدة أشهر، أصبح لديه ما يكفي لدفع تكاليف دورة مهنية دون اقتراض."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main idea of the text?",
+        "options": [
+          "A Practical Saving Plan",
+          "A historical war",
+          "A scientific experiment",
+          "A travel advertisement"
+        ],
+        "answer": 0,
+        "why": "العنوان والفقرات توضح الفكرة الرئيسية للنص."
+      },
+      {
+        "type": "mcq",
+        "q": "Which statement is supported by the text?",
+        "options": [
+          "The events have no consequences.",
+          "The text presents a practical lesson and supporting details.",
+          "The writer gives no explanation.",
+          "All people made the same choice."
+        ],
+        "answer": 1,
+        "why": "النص يقدم فكرة رئيسية ويدعمها بتفاصيل واضحة."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the best reading strategy for this text?",
+        "options": [
+          "Ignore the topic.",
+          "Translate every word before reading.",
+          "Identify the main idea and use context for unfamiliar words.",
+          "Read only the final sentence."
+        ],
+        "answer": 2,
+        "why": "فهم الفكرة العامة واستعمال السياق يساعدان على القراءة الفعالة."
+      }
+    ]
+  },
+  {
+    "id": "p12-r-b1-budget",
+    "level": "B1",
+    "order": 30,
+    "title": "Building a Simple Monthly Budget",
+    "titleAr": "إعداد ميزانية شهرية بسيطة",
+    "minutes": 3,
+    "text": [
+      "A monthly budget is a plan for how you will use your income. Start by writing down the money you receive and the expenses you must pay, such as rent, transport and food. Then list flexible expenses, including entertainment and eating out.",
+      "The next step is to compare income with expenses. If you spend more than you earn, look for costs you can reduce. You do not need to remove every enjoyable activity. A realistic plan is easier to follow than an extremely strict one.",
+      "Finally, review your budget at the end of each month. Your costs may change, and your plan should change with them. Even a small amount saved regularly can help you deal with unexpected expenses."
+    ],
+    "translation": [
+      "الميزانية الشهرية خطة لكيفية استخدام دخلك. ابدأ بتدوين الأموال التي تحصل عليها والنفقات التي يجب دفعها، مثل الإيجار والمواصلات والطعام. ثم اكتب النفقات المرنة، ومنها الترفيه وتناول الطعام خارج المنزل.",
+      "الخطوة التالية هي مقارنة الدخل بالنفقات. إذا كنت تنفق أكثر مما تكسب، فابحث عن تكاليف يمكنك تقليلها. لست مضطراً إلى إلغاء كل نشاط ممتع. فالخطة الواقعية أسهل في الالتزام من خطة شديدة الصرامة.",
+      "أخيراً، راجع ميزانيتك في نهاية كل شهر. قد تتغير تكاليفك، وينبغي أن تتغير خطتك معها. حتى المبلغ الصغير الذي تدخره بانتظام يمكن أن يساعدك على مواجهة النفقات غير المتوقعة."
+    ],
+    "vocab": [
+      {
+        "w": "budget",
+        "ar": "ميزانية"
+      },
+      {
+        "w": "expense",
+        "ar": "نفقة"
+      },
+      {
+        "w": "reduce",
+        "ar": "يقلل"
+      },
+      {
+        "w": "unexpected",
+        "ar": "غير متوقع"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What should you write down first?",
+        "options": [
+          "Only entertainment costs",
+          "Income and necessary expenses",
+          "Your future holidays",
+          "Other people’s salaries"
+        ],
+        "answer": 1,
+        "why": "يبدأ النص بتسجيل الدخل والنفقات الضرورية."
+      },
+      {
+        "type": "mcq",
+        "q": "What should you do if you spend more than you earn?",
+        "options": [
+          "Borrow every month",
+          "Ignore the problem",
+          "Find costs to reduce",
+          "Stop saving"
+        ],
+        "answer": 2,
+        "why": "يقترح النص البحث عن تكاليف يمكن تقليلها."
+      },
+      {
+        "type": "mcq",
+        "q": "Why should a budget be reviewed?",
+        "options": [
+          "Costs can change",
+          "Income never changes",
+          "It must be strict",
+          "To avoid all activities"
+        ],
+        "answer": 0,
+        "why": "قد تتغير التكاليف، لذلك ينبغي مراجعة الخطة."
+      }
+    ]
+  },
+  {
+    "id": "p12-r-b1-first-job",
+    "level": "B1",
+    "order": 31,
+    "title": "Preparing for Your First Job Interview",
+    "titleAr": "الاستعداد لأول مقابلة عمل",
+    "minutes": 3,
+    "text": [
+      "A job interview is a chance for an employer to understand your skills, experience and attitude. Before the interview, read the job description carefully. Choose examples that show how you solve problems, work with others and learn new skills.",
+      "You should also prepare a few questions. You might ask what a normal working day looks like, how the team is organised or what training is available. These questions show that you are thinking seriously about the role.",
+      "On the day, arrive a little early and dress appropriately. Listen carefully before answering. If you do not understand a question, it is acceptable to ask the interviewer to repeat or explain it. Clear and honest answers are usually better than memorised speeches."
+    ],
+    "translation": [
+      "مقابلة العمل فرصة لصاحب العمل لفهم مهاراتك وخبرتك وطريقة تعاملك. قبل المقابلة، اقرأ وصف الوظيفة بعناية. اختر أمثلة توضح كيف تحل المشكلات، وتعمل مع الآخرين، وتتعلم مهارات جديدة.",
+      "ينبغي أيضاً إعداد بعض الأسئلة. يمكنك أن تسأل عن شكل يوم العمل المعتاد، أو كيفية تنظيم الفريق، أو التدريب المتاح. تظهر هذه الأسئلة أنك تفكر بجدية في الوظيفة.",
+      "في يوم المقابلة، احضر قبل الموعد بقليل وارتدِ ملابس مناسبة. استمع جيداً قبل الإجابة. إذا لم تفهم سؤالاً، فمن المقبول أن تطلب من المحاور تكراره أو شرحه. تكون الإجابات الواضحة والصادقة عادة أفضل من الخطب المحفوظة."
+    ],
+    "vocab": [
+      {
+        "w": "employer",
+        "ar": "صاحب العمل"
+      },
+      {
+        "w": "attitude",
+        "ar": "موقف / طريقة تعامل"
+      },
+      {
+        "w": "appropriately",
+        "ar": "بشكل مناسب"
+      },
+      {
+        "w": "memorised",
+        "ar": "محفوظ"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What should you do before the interview?",
+        "options": [
+          "Ignore the job description",
+          "Prepare examples of your skills",
+          "Memorise every possible answer",
+          "Arrive late"
+        ],
+        "answer": 1,
+        "why": "ينصح النص بقراءة وصف الوظيفة واختيار أمثلة عملية."
+      },
+      {
+        "type": "mcq",
+        "q": "Why prepare questions for the employer?",
+        "options": [
+          "To control the interview",
+          "To show serious interest",
+          "To avoid answering",
+          "To finish quickly"
+        ],
+        "answer": 1,
+        "why": "الأسئلة تظهر اهتمامك الجاد بالوظيفة."
+      },
+      {
+        "type": "mcq",
+        "q": "What should you do if a question is unclear?",
+        "options": [
+          "Guess immediately",
+          "Stay silent",
+          "Ask for clarification",
+          "Change the subject"
+        ],
+        "answer": 2,
+        "why": "يمكنك طلب التكرار أو التوضيح."
+      }
+    ]
+  },
+  {
+    "id": "p13-r-b1-budget",
+    "level": "B1",
+    "order": 100,
+    "title": "A Simple Personal Budget",
+    "titleAr": "ميزانية شخصية بسيطة",
+    "minutes": 3,
+    "text": [
+      "When people begin earning money, it can be tempting to spend everything they receive. A simple budget helps them understand where their money goes and decide what matters most.",
+      "One useful method is to divide income into three groups: essential costs, savings and flexible spending. Essential costs include rent, food and transport. Savings can be used for emergencies or future plans, while flexible spending covers entertainment and other optional purchases.",
+      "A budget should not be so strict that it becomes impossible to follow. Review it every month and adjust it when your circumstances change. The purpose is not to remove enjoyment from life, but to make spending more deliberate."
+    ],
+    "translation": [
+      "عندما يبدأ الناس في كسب المال، قد يميلون إلى إنفاق كل ما يحصلون عليه. تساعد الميزانية البسيطة على فهم أوجه إنفاق المال وتحديد الأمور الأكثر أهمية.",
+      "من الطرق المفيدة تقسيم الدخل إلى ثلاث مجموعات: النفقات الأساسية، والادخار، والإنفاق المرن. تشمل النفقات الأساسية الإيجار والطعام والنقل. ويمكن استخدام المدخرات للطوارئ أو الخطط المستقبلية، بينما يغطي الإنفاق المرن الترفيه والمشتريات الاختيارية الأخرى.",
+      "ينبغي ألا تكون الميزانية صارمة إلى درجة يصعب معها الالتزام بها. راجعها كل شهر وعدّلها عندما تتغير ظروفك. فالهدف ليس حرمان نفسك من متعة الحياة، بل جعل الإنفاق أكثر وعياً."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What does a budget help people understand?",
+        "options": [
+          "Where their money goes",
+          "How to avoid all spending",
+          "How to earn a salary"
+        ],
+        "answer": 0,
+        "why": "الميزانية توضح أين يذهب المال."
+      },
+      {
+        "type": "mcq",
+        "q": "Which is an essential cost?",
+        "options": [
+          "Cinema tickets",
+          "Rent",
+          "A new game"
+        ],
+        "answer": 1,
+        "why": "الإيجار من النفقات الأساسية."
+      },
+      {
+        "type": "mcq",
+        "q": "Why should a budget be reviewed?",
+        "options": [
+          "Circumstances can change",
+          "Prices never change",
+          "Savings are unnecessary"
+        ],
+        "answer": 0,
+        "why": "قد تتغير الظروف ولذلك ينبغي مراجعتها."
+      }
+    ]
+  },
+  {
+    "id": "p13-r-b1-feedback",
+    "level": "B1",
+    "order": 101,
+    "title": "Using Feedback to Improve",
+    "titleAr": "استخدام الملاحظات للتطور",
+    "minutes": 3,
+    "text": [
+      "Feedback can feel uncomfortable, especially when it points out mistakes. Yet useful feedback is one of the fastest ways to improve a skill. The key is to separate information about your work from judgments about your personal value.",
+      "When someone gives you feedback, listen without interrupting. Ask for a specific example if the comment is unclear. Then choose one or two changes you can practise rather than trying to fix everything at once.",
+      "You should also evaluate the advice. Feedback is helpful when it is clear, relevant and based on something the person has observed. You do not have to accept every opinion, but you should consider it carefully before deciding what to do."
+    ],
+    "translation": [
+      "قد تكون الملاحظات غير مريحة، خصوصاً عندما تشير إلى الأخطاء. ومع ذلك، تعد الملاحظات المفيدة من أسرع الطرق لتطوير المهارة. والمفتاح هو الفصل بين المعلومات المتعلقة بعملك والأحكام المتعلقة بقيمتك الشخصية.",
+      "عندما يقدم لك شخص ملاحظة، استمع دون مقاطعة. اطلب مثالاً محدداً إذا لم يكن التعليق واضحاً. ثم اختر تغييراً أو تغييرين يمكنك التدرب عليهما بدلاً من محاولة إصلاح كل شيء دفعة واحدة.",
+      "ينبغي أيضاً تقييم النصيحة. تكون الملاحظات مفيدة عندما تكون واضحة وذات صلة ومستندة إلى شيء لاحظه الشخص. لست مضطراً إلى قبول كل رأي، لكن عليك التفكير فيه بعناية قبل اتخاذ القرار."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What should a learner do if feedback is unclear?",
+        "options": [
+          "Ignore it",
+          "Ask for an example",
+          "Argue immediately"
+        ],
+        "answer": 1,
+        "why": "ينصح النص بطلب مثال محدد."
+      },
+      {
+        "type": "mcq",
+        "q": "How many changes should someone focus on first?",
+        "options": [
+          "One or two",
+          "Ten",
+          "All possible changes"
+        ],
+        "answer": 0,
+        "why": "يقترح النص التركيز على تغيير أو اثنين."
+      },
+      {
+        "type": "mcq",
+        "q": "Does the writer say to accept every opinion?",
+        "options": [
+          "Yes",
+          "No",
+          "Only from friends"
+        ],
+        "answer": 1,
+        "why": "النص يدعو إلى التفكير في الرأي لا قبوله تلقائياً."
+      }
+    ]
+  },
+  {
+    "id": "r-b1-p14-the-value-of-a-clear-budget",
+    "level": "B1",
+    "order": 102,
+    "title": "The Value of a Clear Budget",
+    "titleAr": "أهمية الميزانية الواضحة",
+    "minutes": 2,
+    "text": [
+      "When people start earning money, it can be tempting to spend without planning. Small purchases may seem harmless, but they can become a large part of monthly expenses. A simple budget helps people understand where their money goes.",
+      "A useful method is to record income and expenses for one month. Then separate essential costs, such as rent and food, from optional spending. The aim is not to avoid every pleasure. It is to make deliberate choices and save a realistic amount regularly."
+    ],
+    "translation": [
+      "عندما يبدأ الناس في كسب المال، قد يكون من المغري الإنفاق دون تخطيط. قد تبدو المشتريات الصغيرة غير مؤذية، لكنها يمكن أن تشكل جزءاً كبيراً من النفقات الشهرية. تساعد الميزانية البسيطة الناس على فهم أين تذهب أموالهم.",
+      "من الطرق المفيدة تسجيل الدخل والنفقات لمدة شهر. بعد ذلك، ينبغي فصل التكاليف الأساسية، مثل الإيجار والطعام، عن الإنفاق الاختياري. ليس الهدف تجنب كل متعة، بل اتخاذ قرارات مدروسة وادخار مبلغ واقعي بانتظام."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What can small purchases become?",
+        "options": [
+          "A large part of monthly expenses",
+          "A source of income",
+          "A type of investment"
+        ],
+        "answer": 0,
+        "why": "قد تشكل جزءاً كبيراً من النفقات الشهرية."
+      },
+      {
+        "type": "mcq",
+        "q": "What should people record for one month?",
+        "options": [
+          "Only their rent",
+          "Income and expenses",
+          "Their working hours"
+        ],
+        "answer": 1,
+        "why": "ينصح النص بتسجيل الدخل والنفقات."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the aim of a budget?",
+        "options": [
+          "To avoid all pleasure",
+          "To make deliberate choices",
+          "To spend all income"
+        ],
+        "answer": 1,
+        "why": "الهدف اتخاذ قرارات مدروسة."
+      }
+    ]
+  },
+  {
+    "id": "r-b1-p15-extra-1",
+    "level": "B1",
+    "order": 141,
+    "title": "Building a Study Routine",
+    "titleAr": "بناء روتين للدراسة",
+    "minutes": 3,
+    "text": [
+      "A useful study routine does not need to be complicated. It should fit the learner’s daily responsibilities and include short periods of focused work. Studying for twenty minutes regularly may be more effective than trying to study for several hours once a week.",
+      "A learner can choose one clear task for each session, remove distractions and review what was learned at the end. Rest is also important because attention becomes weaker when people are tired. A realistic routine is one that can be repeated over time."
+    ],
+    "translation": [
+      "لا يحتاج روتين الدراسة المفيد إلى أن يكون معقداً. بل ينبغي أن يناسب مسؤوليات المتعلم اليومية وأن يتضمن فترات قصيرة من العمل المركز. وقد تكون الدراسة لمدة عشرين دقيقة بانتظام أكثر فعالية من محاولة الدراسة لساعات طويلة مرة واحدة في الأسبوع.",
+      "يمكن للمتعلم اختيار مهمة واضحة لكل جلسة وإبعاد المشتتات ومراجعة ما تعلمه في النهاية. كما أن الراحة مهمة لأن الانتباه يضعف عندما يشعر الناس بالتعب. والروتين الواقعي هو الذي يمكن الاستمرار عليه مع مرور الوقت."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of the text?",
+        "options": [
+          "Building a Study Routine",
+          "To describe a fictional character",
+          "To list unrelated facts"
+        ],
+        "answer": 0,
+        "why": "يعبر العنوان ومحتوى الفقرات عن الفكرة الأساسية."
+      },
+      {
+        "type": "mcq",
+        "q": "Which statement best reflects the text?",
+        "options": [
+          "Careful and informed action matters",
+          "There is never a need to plan",
+          "One simple rule solves every problem"
+        ],
+        "answer": 0,
+        "why": "يركز النص على أهمية التصرف الواعي."
+      },
+      {
+        "type": "mcq",
+        "q": "What can the reader reasonably conclude?",
+        "options": [
+          "The issue requires attention to context",
+          "The issue has no consequences",
+          "The text rejects all change"
+        ],
+        "answer": 0,
+        "why": "الاستنتاج مرتبط بالأفكار المطروحة في النص."
+      }
+    ]
+  },
+  {
+    "id": "r-b1-p15-extra-2",
+    "level": "B1",
+    "order": 142,
+    "title": "Preparing for a Job Interview",
+    "titleAr": "الاستعداد لمقابلة عمل",
+    "minutes": 3,
+    "text": [
+      "A job interview is an opportunity to explain how your skills match the position. Before the meeting, read the job description and prepare examples of tasks you have completed. Clear examples are usually more convincing than general claims about being hardworking or organised.",
+      "It is also useful to prepare questions about the responsibilities, working hours and expectations. During the interview, listen carefully and ask for clarification when necessary. Honest answers help both sides decide whether the position is suitable."
+    ],
+    "translation": [
+      "مقابلة العمل فرصة لشرح مدى توافق مهاراتك مع الوظيفة. قبل اللقاء، اقرأ وصف الوظيفة وأعد أمثلة عن المهام التي أنجزتها. تكون الأمثلة الواضحة عادة أكثر إقناعاً من الادعاءات العامة بأنك مجتهد أو منظم.",
+      "ومن المفيد أيضاً إعداد أسئلة حول المسؤوليات وساعات العمل والتوقعات. أثناء المقابلة، استمع جيداً واطلب التوضيح عند الحاجة. تساعد الإجابات الصادقة الطرفين على تحديد ما إذا كانت الوظيفة مناسبة."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of the text?",
+        "options": [
+          "Preparing for a Job Interview",
+          "To describe a fictional character",
+          "To list unrelated facts"
+        ],
+        "answer": 0,
+        "why": "يعبر العنوان ومحتوى الفقرات عن الفكرة الأساسية."
+      },
+      {
+        "type": "mcq",
+        "q": "Which statement best reflects the text?",
+        "options": [
+          "Careful and informed action matters",
+          "There is never a need to plan",
+          "One simple rule solves every problem"
+        ],
+        "answer": 0,
+        "why": "يركز النص على أهمية التصرف الواعي."
+      },
+      {
+        "type": "mcq",
+        "q": "What can the reader reasonably conclude?",
+        "options": [
+          "The issue requires attention to context",
+          "The issue has no consequences",
+          "The text rejects all change"
+        ],
+        "answer": 0,
+        "why": "الاستنتاج مرتبط بالأفكار المطروحة في النص."
+      }
+    ]
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "r-a2-alexandria",
+    "level": "A2",
+    "order": 1,
+    "title": "A Weekend in Alexandria",
+    "titleAr": "عطلة نهاية أسبوع في الإسكندرية",
+    "minutes": 2,
+    "text": [
+      "Last weekend, my friends and I visited Alexandria. We took an early train from Cairo and arrived at ten o'clock. The weather was sunny, but a cool wind came from the sea.",
+      "First, we walked along the beach and took many photos. Then we had lunch in a small restaurant near the port. The fish was fresh and delicious, and the prices were not high.",
+      "In the afternoon, we visited the old library. We stayed there for two hours because there was so much to see. We were tired when we got back to the station, but we were also very happy."
+    ],
+    "translation": [
+      "في عطلة نهاية الأسبوع الماضية، زرت أنا وأصدقائي الإسكندرية. استقللنا قطاراً مبكراً من القاهرة ووصلنا في العاشرة. كان الطقس مشمساً، لكن هبّت رياح باردة من البحر.",
+      "أولاً، مشينا على طول الشاطئ والتقطنا صوراً كثيرة. ثم تناولنا الغداء في مطعم صغير قرب الميناء. كان السمك طازجاً ولذيذاً، ولم تكن الأسعار مرتفعة.",
+      "بعد الظهر، زرنا المكتبة القديمة. بقينا فيها ساعتين لأنه كان هناك الكثير لنراه. كنا متعبين عندما عدنا إلى المحطة، لكننا كنا سعداء جداً أيضاً."
+    ],
+    "vocab": [
+      {
+        "w": "beach",
+        "ar": "الشاطئ"
+      },
+      {
+        "w": "port",
+        "ar": "الميناء"
+      },
+      {
+        "w": "delicious",
+        "ar": "لذيذ"
+      },
+      {
+        "w": "wind",
+        "ar": "الرياح"
+      },
+      {
+        "w": "station",
+        "ar": "المحطة"
+      },
+      {
+        "w": "sunny",
+        "ar": "مشمس"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "How did the friends travel to Alexandria?",
+        "options": [
+          "By car",
+          "By bus",
+          "By train",
+          "By plane"
+        ],
+        "answer": 2,
+        "why": "يقول النص: We took an early train."
+      },
+      {
+        "type": "mcq",
+        "q": "What was the weather like?",
+        "options": [
+          "Rainy and cold",
+          "Sunny with a cool wind",
+          "Hot and humid",
+          "Snowy"
+        ],
+        "answer": 1,
+        "why": "كان الطقس مشمساً مع رياح باردة من البحر."
+      },
+      {
+        "type": "mcq",
+        "q": "Why did they stay two hours at the library?",
+        "options": [
+          "It was raining",
+          "There was a lot to see",
+          "They were waiting for a train",
+          "They were hungry"
+        ],
+        "answer": 1,
+        "why": "بقوا ساعتين لأنه كان هناك الكثير لرؤيته."
+      },
+      {
+        "type": "mcq",
+        "q": "The restaurant was very expensive.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "why": "يقول النص إن الأسعار لم تكن مرتفعة."
+      }
+    ]
+  },
+  {
+    "id": "r-a2-new-job",
+    "level": "A2",
+    "order": 2,
+    "title": "A New Job",
+    "titleAr": "وظيفة جديدة",
+    "minutes": 2,
+    "text": [
+      "Nadia started a new job last Monday. She works in an office in the city centre. She was nervous on her first day because she did not know anybody.",
+      "Her boss, Mr Hassan, introduced her to her colleagues. They were friendly and helped her with the computer system. At lunchtime, two of them invited her to eat with them.",
+      "Now Nadia feels more confident. She starts work at nine and finishes at five. She likes her job, but the journey is long. She wants to find a flat closer to the office."
+    ],
+    "translation": [
+      "بدأت نادية عملاً جديداً يوم الاثنين الماضي. تعمل في مكتب وسط المدينة. كانت متوترة في يومها الأول لأنها لم تكن تعرف أحداً.",
+      "قدّمها مديرها السيد حسن إلى زملائها. كانوا ودودين وساعدوها في نظام الحاسوب. وقت الغداء، دعاها اثنان منهم لتأكل معهما.",
+      "الآن تشعر نادية بثقة أكبر. تبدأ العمل في التاسعة وتنتهي في الخامسة. تحب عملها، لكن الطريق طويل. تريد أن تجد شقة أقرب إلى المكتب."
+    ],
+    "vocab": [
+      {
+        "w": "introduced",
+        "ar": "قدّم (شخصاً لآخر)",
+        "forms": [
+          "introduce"
+        ]
+      },
+      {
+        "w": "journey",
+        "ar": "الرحلة (الطريق إلى العمل)"
+      },
+      {
+        "w": "centre",
+        "ar": "المركز، وسط المدينة"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Why was Nadia nervous on her first day?",
+        "options": [
+          "She was late",
+          "She did not know anyone",
+          "Her boss was angry",
+          "She lost her phone"
+        ],
+        "answer": 1,
+        "why": "كانت متوترة لأنها لم تكن تعرف أحداً."
+      },
+      {
+        "type": "mcq",
+        "q": "Who introduced Nadia to her colleagues?",
+        "options": [
+          "Her friend",
+          "Mr Hassan",
+          "A customer",
+          "Her sister"
+        ],
+        "answer": 1,
+        "why": "قدّمها مديرها السيد حسن."
+      },
+      {
+        "type": "mcq",
+        "q": "What problem does Nadia have now?",
+        "options": [
+          "She dislikes her colleagues",
+          "Her office is too small",
+          "The journey to work is long",
+          "She works at night"
+        ],
+        "answer": 2,
+        "why": "النص يقول: the journey is long."
+      },
+      {
+        "type": "mcq",
+        "q": "What time does she finish work?",
+        "options": [
+          "At three",
+          "At four",
+          "At five",
+          "At six"
+        ],
+        "answer": 2,
+        "why": "تنتهي من العمل في الخامسة."
+      }
+    ]
+  },
+  {
+    "id": "r-p11-a2-weekend",
+    "level": "A2",
+    "order": 99,
+    "title": "A Weekend Without a Car",
+    "titleAr": "عطلة نهاية أسبوع دون سيارة",
+    "minutes": 3,
+    "text": [
+      "Last weekend, my brother and I decided to leave the car at home. We took the bus to the old town and walked through its narrow streets.",
+      "We visited a small museum, ate lunch in a family restaurant and bought fruit from a market. The journey took longer than driving, but we saved money and noticed many interesting places.",
+      "On Sunday, we rented bicycles near the river. By the end of the weekend, we felt tired but relaxed. We agreed to use public transport more often."
+    ],
+    "translation": [
+      "في عطلة نهاية الأسبوع الماضية، قررت أنا وأخي ترك السيارة في المنزل. أخذنا الحافلة إلى المدينة القديمة وتجولنا في شوارعها الضيقة.",
+      "زرنا متحفاً صغيراً وتناولنا الغداء في مطعم عائلي واشترينا الفاكهة من سوق. استغرقت الرحلة وقتاً أطول من القيادة، لكننا وفرنا المال ولاحظنا أماكن مثيرة للاهتمام.",
+      "يوم الأحد، استأجرنا دراجتين قرب النهر. وفي نهاية العطلة شعرنا بالتعب لكننا كنا مرتاحين. واتفقنا على استخدام النقل العمومي أكثر."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main idea of the text?",
+        "options": [
+          "A Weekend Without a Car",
+          "A historical war",
+          "A scientific experiment",
+          "A travel advertisement"
+        ],
+        "answer": 0,
+        "why": "العنوان والفقرات توضح الفكرة الرئيسية للنص."
+      },
+      {
+        "type": "mcq",
+        "q": "Which statement is supported by the text?",
+        "options": [
+          "The events have no consequences.",
+          "The text presents a practical lesson and supporting details.",
+          "The writer gives no explanation.",
+          "All people made the same choice."
+        ],
+        "answer": 1,
+        "why": "النص يقدم فكرة رئيسية ويدعمها بتفاصيل واضحة."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the best reading strategy for this text?",
+        "options": [
+          "Ignore the topic.",
+          "Translate every word before reading.",
+          "Identify the main idea and use context for unfamiliar words.",
+          "Read only the final sentence."
+        ],
+        "answer": 2,
+        "why": "فهم الفكرة العامة واستعمال السياق يساعدان على القراءة الفعالة."
+      }
+    ]
+  },
+  {
+    "id": "p13-r-a2-new-routine",
+    "level": "A2",
+    "order": 100,
+    "title": "Building a Healthy Routine",
+    "titleAr": "بناء روتين صحي",
+    "minutes": 2,
+    "text": [
+      "After a busy year at work, Sam decided to change his daily routine. He began walking for twenty minutes every morning and prepared his lunch at home instead of buying fast food.",
+      "At first, the changes were difficult. He sometimes felt tired and wanted to stop. However, he asked a friend to join him, and they encouraged each other. After two months, Sam had more energy and slept better.",
+      "Sam learned that small habits can make a real difference. He did not need an expensive gym or a strict diet. He only needed a realistic plan and the patience to follow it."
+    ],
+    "translation": [
+      "بعد سنة مزدحمة في العمل، قرر سام تغيير روتينه اليومي. بدأ يمشي عشرين دقيقة كل صباح، وأصبح يحضر غداءه في المنزل بدلاً من شراء الوجبات السريعة.",
+      "في البداية، كانت التغييرات صعبة. كان يشعر بالتعب أحياناً ويرغب في التوقف. لكنه طلب من صديق أن ينضم إليه، وشجع كل منهما الآخر. بعد شهرين، أصبح لدى سام نشاط أكبر وصار ينام بصورة أفضل.",
+      "تعلم سام أن العادات الصغيرة يمكن أن تحدث فرقاً حقيقياً. لم يكن بحاجة إلى نادٍ رياضي باهظ أو نظام غذائي صارم. كان يحتاج فقط إلى خطة واقعية وصبر للالتزام بها."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What did Sam start doing every morning?",
+        "options": [
+          "Running for an hour",
+          "Walking for twenty minutes",
+          "Going to the gym"
+        ],
+        "answer": 1,
+        "why": "بدأ المشي عشرين دقيقة كل صباح."
+      },
+      {
+        "type": "mcq",
+        "q": "Why did he continue when it was difficult?",
+        "options": [
+          "A friend joined him",
+          "His manager asked him",
+          "He bought new shoes"
+        ],
+        "answer": 0,
+        "why": "انضم إليه صديق وشجعه."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the main lesson?",
+        "options": [
+          "Only expensive plans work",
+          "Small habits can help",
+          "Change must be immediate"
+        ],
+        "answer": 1,
+        "why": "النص يؤكد أثر العادات الصغيرة."
+      }
+    ]
+  },
+  {
+    "id": "r-a2-p14-a-new-routine-for-better-health",
+    "level": "A2",
+    "order": 101,
+    "title": "A New Routine for Better Health",
+    "titleAr": "روتين جديد لصحة أفضل",
+    "minutes": 2,
+    "text": [
+      "For a long time, Lina felt tired after work. She often ordered fast food and stayed up late watching videos. One Monday, she decided to make a few small changes instead of changing everything at once.",
+      "She started walking for twenty minutes after dinner and prepared lunch at home. She also turned off her phone thirty minutes before bed. After a month, she felt more energetic. The changes were simple, but she could maintain them."
+    ],
+    "translation": [
+      "لفترة طويلة، كانت لينا تشعر بالتعب بعد العمل. وكانت تطلب الوجبات السريعة كثيراً وتسهر لمشاهدة مقاطع الفيديو. في يوم اثنين، قررت إجراء تغييرات صغيرة بدلاً من تغيير كل شيء دفعة واحدة.",
+      "بدأت تمشي عشرين دقيقة بعد العشاء وتحضر الغداء في المنزل. كما أصبحت تغلق هاتفها قبل النوم بثلاثين دقيقة. بعد شهر، شعرت بنشاط أكبر. كانت التغييرات بسيطة، لكنها استطاعت الاستمرار عليها."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What was Lina’s first approach?",
+        "options": [
+          "She changed everything in one day",
+          "She made a few small changes",
+          "She stopped working"
+        ],
+        "answer": 1,
+        "why": "قررت إجراء تغييرات صغيرة."
+      },
+      {
+        "type": "mcq",
+        "q": "What did she do before bed?",
+        "options": [
+          "She turned off her phone",
+          "She ordered dinner",
+          "She went for a run"
+        ],
+        "answer": 0,
+        "why": "أغلقت هاتفها قبل النوم."
+      },
+      {
+        "type": "mcq",
+        "q": "What happened after a month?",
+        "options": [
+          "She felt more energetic",
+          "She stopped walking",
+          "She felt worse"
+        ],
+        "answer": 0,
+        "why": "شعرت بنشاط أكبر بعد شهر."
+      }
+    ]
+  }
+]

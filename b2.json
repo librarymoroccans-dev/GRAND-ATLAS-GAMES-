@@ -1,0 +1,521 @@
+[
+  {
+    "id": "r-b2-remote-work",
+    "level": "B2",
+    "order": 1,
+    "title": "Remote Work: A Lasting Change?",
+    "titleAr": "العمل عن بُعد: تغيير دائم؟",
+    "minutes": 3,
+    "text": [
+      "Before 2020, working from home was unusual for most employees. Today, millions of people split their week between the office and their living room, and many companies have rewritten their policies accordingly.",
+      "Supporters argue that remote work saves commuting time, reduces costs and allows people to live far from expensive city centres. Surveys often show that employees value this flexibility as much as a higher salary.",
+      "Critics, however, point to hidden costs. Junior staff may miss out on informal learning from experienced colleagues, and teams can lose the spontaneous conversations that produce new ideas. There is also a risk that people feel isolated.",
+      "Most experts now believe that hybrid models, which combine office days with home days, offer a reasonable compromise. The challenge is to design them fairly, so that those who work remotely are not overlooked when promotions are decided."
+    ],
+    "translation": [
+      "قبل عام 2020، كان العمل من المنزل أمراً غير معتاد لمعظم الموظفين. واليوم يقسّم ملايين الأشخاص أسبوعهم بين المكتب وغرفة المعيشة، وأعادت شركات كثيرة صياغة سياساتها وفقاً لذلك.",
+      "يرى المؤيدون أن العمل عن بُعد يوفّر وقت التنقل ويقلل التكاليف ويتيح للناس العيش بعيداً عن مراكز المدن الغالية. وتُظهر الاستطلاعات غالباً أن الموظفين يقدّرون هذه المرونة بقدر ما يقدّرون الراتب الأعلى.",
+      "أما المنتقدون فيشيرون إلى تكاليف خفية. فقد يفوّت الموظفون المبتدئون فرصة التعلم غير الرسمي من زملائهم ذوي الخبرة، وقد تفقد الفرق المحادثات العفوية التي تولّد أفكاراً جديدة. وهناك أيضاً خطر أن يشعر الناس بالعزلة.",
+      "ويعتقد معظم الخبراء الآن أن النماذج المختلطة، التي تجمع بين أيام المكتب وأيام المنزل، تقدّم حلاً وسطاً معقولاً. والتحدي هو تصميمها بإنصاف، حتى لا يتم تجاهل من يعملون عن بُعد عند تحديد الترقيات."
+    ],
+    "vocab": [
+      {
+        "w": "commuting",
+        "ar": "التنقل بين البيت والعمل",
+        "forms": [
+          "commute"
+        ]
+      },
+      {
+        "w": "flexibility",
+        "ar": "المرونة"
+      },
+      {
+        "w": "hybrid",
+        "ar": "مختلط (يجمع بين نظامين)"
+      },
+      {
+        "w": "compromise",
+        "ar": "حل وسط"
+      },
+      {
+        "w": "isolated",
+        "ar": "معزول"
+      },
+      {
+        "w": "overlooked",
+        "ar": "مُتجاهَل",
+        "forms": [
+          "overlook"
+        ]
+      },
+      {
+        "w": "spontaneous",
+        "ar": "عفوي"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What do supporters say remote work does?",
+        "options": [
+          "Raises prices",
+          "Saves commuting time and costs",
+          "Reduces salaries",
+          "Improves office design"
+        ],
+        "answer": 1,
+        "why": "يقول المؤيدون إنه يوفّر وقت التنقل والتكاليف."
+      },
+      {
+        "type": "mcq",
+        "q": "What is a hidden cost for junior staff?",
+        "options": [
+          "Higher taxes",
+          "Missing informal learning",
+          "Longer journeys",
+          "Less holiday"
+        ],
+        "answer": 1,
+        "why": "قد يفوّتون التعلم غير الرسمي من الزملاء ذوي الخبرة."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the challenge of hybrid models?",
+        "options": [
+          "Making them cheap",
+          "Designing them fairly",
+          "Hiring more staff",
+          "Removing offices"
+        ],
+        "answer": 1,
+        "why": "التحدي هو تصميمها بإنصاف."
+      },
+      {
+        "type": "mcq",
+        "q": "The writer says remote work was common before 2020.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "why": "النص يقول إنه كان غير معتاد قبل 2020."
+      }
+    ]
+  },
+  {
+    "id": "r-p11-b2-remote-work",
+    "level": "B2",
+    "order": 99,
+    "title": "The Trade-offs of Remote Work",
+    "titleAr": "مقايضات العمل عن بُعد",
+    "minutes": 4,
+    "text": [
+      "Remote work is often presented as a straightforward improvement in working life. It can reduce commuting time, widen access to employment and allow organisations to recruit beyond their immediate geographical area. Yet these advantages do not automatically produce better working conditions.",
+      "Employees may struggle to separate professional responsibilities from private life, particularly when expectations about availability remain unclear. New staff can also find it harder to learn informal procedures when they rarely meet colleagues in person.",
+      "A sustainable arrangement therefore requires more than digital tools. Managers need explicit communication rules, measurable outcomes and deliberate opportunities for collaboration. The central question is not whether remote work is universally better, but which tasks and teams benefit from it, and under what conditions."
+    ],
+    "translation": [
+      "غالباً ما يُقدَّم العمل عن بُعد باعتباره تحسناً مباشراً في الحياة المهنية. فهو قد يقلل وقت التنقل، ويوسع فرص الوصول إلى الوظائف، ويسمح للمؤسسات بالتوظيف خارج نطاقها الجغرافي المباشر. لكن هذه المزايا لا تؤدي تلقائياً إلى ظروف عمل أفضل.",
+      "قد يجد الموظفون صعوبة في الفصل بين المسؤوليات المهنية والحياة الخاصة، خصوصاً عندما تكون توقعات التوفر غير واضحة. كما قد يجد الموظفون الجدد صعوبة أكبر في تعلم الإجراءات غير الرسمية عندما نادراً ما يلتقون بزملائهم حضورياً.",
+      "لذلك يتطلب الترتيب المستدام أكثر من مجرد أدوات رقمية. يحتاج المديرون إلى قواعد تواصل واضحة، ونتائج قابلة للقياس، وفرص مقصودة للتعاون. والسؤال الأساسي ليس ما إذا كان العمل عن بُعد أفضل للجميع، بل ما المهام والفرق التي تستفيد منه، وتحت أي ظروف."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main idea of the text?",
+        "options": [
+          "The Trade-offs of Remote Work",
+          "A historical war",
+          "A scientific experiment",
+          "A travel advertisement"
+        ],
+        "answer": 0,
+        "why": "العنوان والفقرات توضح الفكرة الرئيسية للنص."
+      },
+      {
+        "type": "mcq",
+        "q": "Which statement is supported by the text?",
+        "options": [
+          "The events have no consequences.",
+          "The text presents a practical lesson and supporting details.",
+          "The writer gives no explanation.",
+          "All people made the same choice."
+        ],
+        "answer": 1,
+        "why": "النص يقدم فكرة رئيسية ويدعمها بتفاصيل واضحة."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the best reading strategy for this text?",
+        "options": [
+          "Ignore the topic.",
+          "Translate every word before reading.",
+          "Identify the main idea and use context for unfamiliar words.",
+          "Read only the final sentence."
+        ],
+        "answer": 2,
+        "why": "فهم الفكرة العامة واستعمال السياق يساعدان على القراءة الفعالة."
+      }
+    ]
+  },
+  {
+    "id": "p12-r-b2-remote-team",
+    "level": "B2",
+    "order": 30,
+    "title": "How Remote Teams Build Trust",
+    "titleAr": "كيف تبني الفرق عن بعد الثقة",
+    "minutes": 4,
+    "text": [
+      "Remote work offers flexibility, but it also changes how colleagues build relationships. In an office, people often exchange information through brief conversations. Remote teams need to create these opportunities more deliberately.",
+      "Clear expectations are essential. Team members should know who is responsible for each task, when work is due and how decisions are made. Written updates can reduce confusion, provided they are concise and easy to find.",
+      "Trust does not come from constant monitoring. It grows when people meet commitments, communicate problems early and receive useful feedback. Managers should focus on outcomes rather than measuring activity by the number of messages or hours online."
+    ],
+    "translation": [
+      "يوفر العمل عن بعد مرونة، لكنه يغير أيضاً طريقة بناء الزملاء للعلاقات. في المكتب، يتبادل الناس المعلومات غالباً عبر محادثات قصيرة. أما الفرق عن بعد فتحتاج إلى خلق هذه الفرص بشكل مقصود أكثر.",
+      "التوقعات الواضحة ضرورية. ينبغي أن يعرف أعضاء الفريق المسؤول عن كل مهمة، وموعد تسليم العمل، وكيفية اتخاذ القرارات. ويمكن للتحديثات المكتوبة تقليل الالتباس، بشرط أن تكون موجزة وسهلة العثور عليها.",
+      "لا تنشأ الثقة من المراقبة المستمرة. بل تنمو عندما يفي الناس بالتزاماتهم، ويتواصلون بشأن المشكلات مبكراً، ويتلقون ملاحظات مفيدة. ينبغي للمديرين التركيز على النتائج بدلاً من قياس النشاط بعدد الرسائل أو ساعات الاتصال."
+    ],
+    "vocab": [
+      {
+        "w": "deliberately",
+        "ar": "عن قصد"
+      },
+      {
+        "w": "expectation",
+        "ar": "توقع"
+      },
+      {
+        "w": "commitment",
+        "ar": "التزام"
+      },
+      {
+        "w": "outcome",
+        "ar": "نتيجة"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Why do remote teams need deliberate communication?",
+        "options": [
+          "They have no tasks",
+          "They lack informal office conversations",
+          "They work fewer hours",
+          "They do not use writing"
+        ],
+        "answer": 1,
+        "why": "العمل عن بعد يقلل المحادثات العفوية في المكتب."
+      },
+      {
+        "type": "mcq",
+        "q": "What should written updates be like?",
+        "options": [
+          "Long and frequent",
+          "Concise and easy to find",
+          "Private and unclear",
+          "Only verbal"
+        ],
+        "answer": 1,
+        "why": "يشير النص إلى أن التحديثات يجب أن تكون موجزة وسهلة العثور."
+      },
+      {
+        "type": "mcq",
+        "q": "According to the text, trust grows when people…",
+        "options": [
+          "are monitored constantly",
+          "send many messages",
+          "meet commitments and communicate early",
+          "stay online all day"
+        ],
+        "answer": 2,
+        "why": "الثقة ترتبط بالوفاء بالالتزامات والتواصل المبكر."
+      }
+    ]
+  },
+  {
+    "id": "p12-r-b2-learning-feedback",
+    "level": "B2",
+    "order": 31,
+    "title": "Using Feedback to Improve",
+    "titleAr": "استخدام الملاحظات من أجل التحسن",
+    "minutes": 4,
+    "text": [
+      "Feedback can be uncomfortable, especially when it points to a mistake. However, useful feedback is not a judgement of a person’s value. It is information about a particular action and how that action could be improved.",
+      "The most helpful feedback is specific. “Your presentation was bad” gives little direction. “The main point was difficult to follow because the slides contained too much text” identifies a problem that can be addressed.",
+      "Receiving feedback is also a skill. Listen without interrupting, ask for an example if necessary and decide which suggestions are practical. You do not have to accept every opinion, but you should consider it before rejecting it."
+    ],
+    "translation": [
+      "قد تكون الملاحظات غير مريحة، خاصة عندما تشير إلى خطأ. لكن الملاحظات المفيدة ليست حكماً على قيمة الشخص، بل معلومات عن تصرف محدد وكيف يمكن تحسينه.",
+      "تكون الملاحظات الأكثر فائدة محددة. فقول «كان عرضك سيئاً» لا يقدم توجيهاً كافياً. أما قول «كان من الصعب متابعة الفكرة الرئيسية لأن الشرائح احتوت على نص كثير» فيحدد مشكلة يمكن معالجتها.",
+      "إن تلقي الملاحظات مهارة أيضاً. استمع دون مقاطعة، واطلب مثالاً عند الحاجة، ثم قرر أي الاقتراحات قابل للتطبيق. لست مضطراً إلى قبول كل رأي، لكن ينبغي التفكير فيه قبل رفضه."
+    ],
+    "vocab": [
+      {
+        "w": "judgement",
+        "ar": "حكم / تقييم"
+      },
+      {
+        "w": "specific",
+        "ar": "محدد"
+      },
+      {
+        "w": "address",
+        "ar": "يعالج"
+      },
+      {
+        "w": "practical",
+        "ar": "عملي / قابل للتطبيق"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is useful feedback mainly about?",
+        "options": [
+          "A person’s total value",
+          "A specific action and possible improvement",
+          "Personal popularity",
+          "Past achievements only"
+        ],
+        "answer": 1,
+        "why": "الملاحظات المفيدة تتعلق بتصرف محدد وكيفية تحسينه."
+      },
+      {
+        "type": "mcq",
+        "q": "Why is the second presentation comment more useful?",
+        "options": [
+          "It is shorter",
+          "It identifies a specific problem",
+          "It praises the speaker",
+          "It avoids details"
+        ],
+        "answer": 1,
+        "why": "التعليق يحدد سبب المشكلة."
+      },
+      {
+        "type": "mcq",
+        "q": "What should you do before rejecting feedback?",
+        "options": [
+          "Consider it",
+          "Interrupt the speaker",
+          "Accept everything",
+          "Ignore the example"
+        ],
+        "answer": 0,
+        "why": "ينصح النص بالتفكير في الرأي قبل رفضه."
+      }
+    ]
+  },
+  {
+    "id": "p13-r-b2-city-transport",
+    "level": "B2",
+    "order": 100,
+    "title": "Rethinking Urban Transport",
+    "titleAr": "إعادة التفكير في النقل الحضري",
+    "minutes": 3,
+    "text": [
+      "As cities grow, transport systems face pressure from rising populations, longer commutes and environmental concerns. Building more roads may appear to be the simplest response, but additional road capacity can encourage more people to drive, eventually creating congestion again.",
+      "Public transport offers a different approach. Reliable buses, trains and safe walking routes can reduce dependence on private cars. However, these services must be frequent, affordable and connected; a network that is difficult to use will not persuade commuters to change their habits.",
+      "No single policy can solve every city’s transport problems. Successful plans usually combine public transport investment, careful urban planning and measures that make walking and cycling safer. The most effective solutions depend on local geography and the needs of residents."
+    ],
+    "translation": [
+      "مع نمو المدن، تواجه أنظمة النقل ضغوطاً بسبب زيادة السكان وطول التنقلات والمخاوف البيئية. وقد يبدو بناء مزيد من الطرق أبسط استجابة، لكن زيادة سعة الطرق قد تشجع مزيداً من الناس على القيادة، فتعود الازدحامات في نهاية المطاف.",
+      "يوفر النقل العام نهجاً مختلفاً. فالحافلات والقطارات الموثوقة ومسارات المشاة الآمنة يمكن أن تقلل الاعتماد على السيارات الخاصة. لكن يجب أن تكون هذه الخدمات متكررة وميسورة ومترابطة؛ فالشبكة صعبة الاستخدام لن تقنع الركاب بتغيير عاداتهم.",
+      "لا توجد سياسة واحدة تحل جميع مشكلات النقل في المدن. تجمع الخطط الناجحة عادة بين الاستثمار في النقل العام والتخطيط الحضري المدروس وإجراءات تجعل المشي وركوب الدراجات أكثر أماناً. وتعتمد الحلول الأكثر فعالية على جغرافية المكان واحتياجات السكان."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Why might building more roads fail to solve congestion?",
+        "options": [
+          "It can encourage more driving",
+          "It stops public transport",
+          "It reduces the population"
+        ],
+        "answer": 0,
+        "why": "زيادة سعة الطرق قد تشجع القيادة وتعيد الازدحام."
+      },
+      {
+        "type": "mcq",
+        "q": "What qualities should public transport have?",
+        "options": [
+          "Rare and expensive",
+          "Frequent and affordable",
+          "Unconnected routes"
+        ],
+        "answer": 1,
+        "why": "يشترط النص أن تكون الخدمات متكررة وميسورة ومترابطة."
+      },
+      {
+        "type": "mcq",
+        "q": "What determines the best transport solution?",
+        "options": [
+          "One universal policy",
+          "Local geography and residents’ needs",
+          "The number of shopping centres"
+        ],
+        "answer": 1,
+        "why": "الحلول تعتمد على المكان واحتياجات السكان."
+      }
+    ]
+  },
+  {
+    "id": "r-b2-p14-why-teams-need-constructive-disagreement",
+    "level": "B2",
+    "order": 101,
+    "title": "Why Teams Need Constructive Disagreement",
+    "titleAr": "لماذا تحتاج الفرق إلى اختلاف بنّاء",
+    "minutes": 3,
+    "text": [
+      "Teams sometimes mistake agreement for efficiency. When everyone accepts the first proposal, meetings may finish quickly, but important weaknesses can remain unnoticed. Constructive disagreement encourages people to examine assumptions and compare alternatives before committing resources.",
+      "The process only works when criticism focuses on ideas rather than individuals. Team members should explain their concerns, listen carefully, and remain willing to revise their views. Disagreement is not automatically productive; it becomes valuable when it is respectful, evidence-based, and connected to a shared objective."
+    ],
+    "translation": [
+      "تخلط الفرق أحياناً بين الاتفاق والكفاءة. عندما يقبل الجميع المقترح الأول، قد تنتهي الاجتماعات بسرعة، لكن نقاط ضعف مهمة قد تبقى دون ملاحظة. يشجع الاختلاف البنّاء الناس على فحص الافتراضات ومقارنة البدائل قبل تخصيص الموارد.",
+      "لا تنجح هذه العملية إلا عندما يركز النقد على الأفكار لا على الأشخاص. ينبغي لأعضاء الفريق توضيح مخاوفهم، والاستماع بعناية، والاستعداد لتعديل آرائهم. فالاختلاف ليس منتجاً تلقائياً؛ بل يصبح ذا قيمة عندما يكون محترماً وقائماً على الأدلة ومرتبطاً بهدف مشترك."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Why can quick agreement be risky?",
+        "options": [
+          "Weaknesses may remain unnoticed",
+          "It always costs more",
+          "It prevents meetings"
+        ],
+        "answer": 0,
+        "why": "قد تبقى نقاط الضعف دون ملاحظة."
+      },
+      {
+        "type": "mcq",
+        "q": "What should criticism focus on?",
+        "options": [
+          "Personal character",
+          "Ideas rather than individuals",
+          "Job titles"
+        ],
+        "answer": 1,
+        "why": "النص يقول إن النقد ينبغي أن يركز على الأفكار."
+      },
+      {
+        "type": "mcq",
+        "q": "When does disagreement become valuable?",
+        "options": [
+          "When it is loud",
+          "When it is respectful and evidence-based",
+          "When nobody changes their mind"
+        ],
+        "answer": 1,
+        "why": "يصبح مفيداً عندما يكون محترماً وقائماً على الأدلة."
+      }
+    ]
+  },
+  {
+    "id": "r-b2-p15-extra-3",
+    "level": "B2",
+    "order": 143,
+    "title": "The Value of Long-Term Thinking",
+    "titleAr": "قيمة التفكير طويل الأمد",
+    "minutes": 3,
+    "text": [
+      "Short-term rewards are easy to notice, while the benefits of long-term decisions may take years to appear. Saving a small amount regularly, learning a professional skill or maintaining good health can seem ordinary in the moment. Their value becomes clearer through consistency.",
+      "Long-term thinking does not mean ignoring immediate needs. It means balancing present responsibilities with future consequences. People make better plans when they identify what matters, consider realistic risks and review their progress instead of expecting instant results."
+    ],
+    "translation": [
+      "يسهل ملاحظة المكافآت قصيرة الأمد، بينما قد يستغرق ظهور فوائد القرارات طويلة الأمد سنوات. قد يبدو ادخار مبلغ صغير بانتظام أو تعلم مهارة مهنية أو الحفاظ على الصحة أمراً عادياً في اللحظة نفسها، لكن قيمته تتضح مع الاستمرارية.",
+      "لا يعني التفكير طويل الأمد تجاهل الاحتياجات الحالية، بل الموازنة بين المسؤوليات الراهنة والنتائج المستقبلية. ويضع الناس خططاً أفضل عندما يحددون ما يهمهم ويدرسون المخاطر الواقعية ويراجعون تقدمهم بدلاً من انتظار نتائج فورية."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of the text?",
+        "options": [
+          "The Value of Long-Term Thinking",
+          "To describe a fictional character",
+          "To list unrelated facts"
+        ],
+        "answer": 0,
+        "why": "يعبر العنوان ومحتوى الفقرات عن الفكرة الأساسية."
+      },
+      {
+        "type": "mcq",
+        "q": "Which statement best reflects the text?",
+        "options": [
+          "Careful and informed action matters",
+          "There is never a need to plan",
+          "One simple rule solves every problem"
+        ],
+        "answer": 0,
+        "why": "يركز النص على أهمية التصرف الواعي."
+      },
+      {
+        "type": "mcq",
+        "q": "What can the reader reasonably conclude?",
+        "options": [
+          "The issue requires attention to context",
+          "The issue has no consequences",
+          "The text rejects all change"
+        ],
+        "answer": 0,
+        "why": "الاستنتاج مرتبط بالأفكار المطروحة في النص."
+      }
+    ]
+  },
+  {
+    "id": "r-b2-p15-extra-4",
+    "level": "B2",
+    "order": 144,
+    "title": "How Negotiation Creates Value",
+    "titleAr": "كيف يخلق التفاوض قيمة",
+    "minutes": 3,
+    "text": [
+      "Negotiation is not simply a contest in which one side wins and the other loses. In many situations, both parties have different priorities that can be combined to create an acceptable agreement. Understanding the other side’s interests is therefore as important as explaining your own position.",
+      "Good preparation includes identifying essential conditions, flexible points and possible alternatives. During the discussion, asking precise questions can reveal options that were not obvious at first. A durable agreement is usually one that both sides understand and consider fair."
+    ],
+    "translation": [
+      "ليس التفاوض مجرد منافسة يفوز فيها طرف ويخسر الآخر. ففي مواقف كثيرة، تكون للطرفين أولويات مختلفة يمكن الجمع بينها للوصول إلى اتفاق مقبول. لذلك فإن فهم مصالح الطرف الآخر لا يقل أهمية عن شرح موقفك.",
+      "يشمل الإعداد الجيد تحديد الشروط الأساسية والنقاط القابلة للتفاوض والبدائل الممكنة. وأثناء النقاش، قد تكشف الأسئلة الدقيقة خيارات لم تكن واضحة في البداية. وغالباً ما يكون الاتفاق المستدام هو الذي يفهمه الطرفان ويعتبرانه عادلاً."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of the text?",
+        "options": [
+          "How Negotiation Creates Value",
+          "To describe a fictional character",
+          "To list unrelated facts"
+        ],
+        "answer": 0,
+        "why": "يعبر العنوان ومحتوى الفقرات عن الفكرة الأساسية."
+      },
+      {
+        "type": "mcq",
+        "q": "Which statement best reflects the text?",
+        "options": [
+          "Careful and informed action matters",
+          "There is never a need to plan",
+          "One simple rule solves every problem"
+        ],
+        "answer": 0,
+        "why": "يركز النص على أهمية التصرف الواعي."
+      },
+      {
+        "type": "mcq",
+        "q": "What can the reader reasonably conclude?",
+        "options": [
+          "The issue requires attention to context",
+          "The issue has no consequences",
+          "The text rejects all change"
+        ],
+        "answer": 0,
+        "why": "الاستنتاج مرتبط بالأفكار المطروحة في النص."
+      }
+    ]
+  }
+]

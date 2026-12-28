@@ -1,0 +1,335 @@
+[
+  {
+    "id": "r-a1-my-day",
+    "level": "A1",
+    "order": 1,
+    "title": "My Day",
+    "titleAr": "يومي",
+    "minutes": 1,
+    "text": [
+      "My name is Omar. I am a student. I get up at six o'clock every morning. I eat bread and eggs for breakfast and drink tea.",
+      "I go to school by bus. I like my teacher. In the evening, I read a book and go to bed at ten."
+    ],
+    "translation": [
+      "اسمي عمر. أنا طالب. أستيقظ في الساعة السادسة كل صباح. آكل الخبز والبيض على الفطور وأشرب الشاي.",
+      "أذهب إلى المدرسة بالحافلة. أحب معلمي. في المساء أقرأ كتاباً وأنام في الساعة العاشرة."
+    ],
+    "vocab": [
+      {
+        "w": "breakfast",
+        "ar": "وجبة الفطور"
+      },
+      {
+        "w": "evening",
+        "ar": "المساء"
+      },
+      {
+        "w": "o'clock",
+        "ar": "الساعة (تمام)"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What time does Omar get up?",
+        "options": [
+          "At five",
+          "At six",
+          "At seven",
+          "At ten"
+        ],
+        "answer": 1,
+        "why": "يقول النص إنه يستيقظ في الساعة السادسة."
+      },
+      {
+        "type": "mcq",
+        "q": "How does Omar go to school?",
+        "options": [
+          "By bus",
+          "By car",
+          "On foot",
+          "By train"
+        ],
+        "answer": 0,
+        "why": "يقول النص: I go to school by bus."
+      },
+      {
+        "type": "mcq",
+        "q": "Omar drinks coffee for breakfast.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "why": "هو يشرب الشاي وليس القهوة."
+      },
+      {
+        "type": "mcq",
+        "q": "When does Omar read a book?",
+        "options": [
+          "In the morning",
+          "At school",
+          "In the evening",
+          "At lunch"
+        ],
+        "answer": 2,
+        "why": "يقرأ كتاباً في المساء قبل النوم."
+      }
+    ]
+  },
+  {
+    "id": "r-a1-my-family",
+    "level": "A1",
+    "order": 2,
+    "title": "My Family",
+    "titleAr": "عائلتي",
+    "minutes": 1,
+    "text": [
+      "I have a small family. My father is a doctor and my mother is a teacher. I have one sister and one brother.",
+      "My sister is ten years old. My brother is fifteen. We live in a house with a garden. We are very happy."
+    ],
+    "translation": [
+      "لدي عائلة صغيرة. والدي طبيب ووالدتي معلمة. لدي أخت واحدة وأخ واحد.",
+      "عمر أختي عشر سنوات. وعمر أخي خمس عشرة سنة. نعيش في بيت له حديقة. نحن سعداء جداً."
+    ],
+    "vocab": [
+      {
+        "w": "garden",
+        "ar": "حديقة"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the father's job?",
+        "options": [
+          "Doctor",
+          "Teacher",
+          "Student",
+          "Driver"
+        ],
+        "answer": 0,
+        "why": "يقول النص: My father is a doctor."
+      },
+      {
+        "type": "mcq",
+        "q": "How old is the sister?",
+        "options": [
+          "Five",
+          "Ten",
+          "Fifteen",
+          "Twenty"
+        ],
+        "answer": 1,
+        "why": "عمر الأخت عشر سنوات."
+      },
+      {
+        "type": "mcq",
+        "q": "How many brothers does the writer have?",
+        "options": [
+          "None",
+          "One",
+          "Two",
+          "Three"
+        ],
+        "answer": 1,
+        "why": "لدى الكاتب أخ واحد."
+      },
+      {
+        "type": "mcq",
+        "q": "The family lives in a flat.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "why": "يعيشون في بيت له حديقة وليس في شقة."
+      }
+    ]
+  },
+  {
+    "id": "r-a1-market",
+    "level": "A1",
+    "order": 3,
+    "title": "At the Market",
+    "titleAr": "في السوق",
+    "minutes": 1,
+    "text": [
+      "Today is Saturday. I go to the market with my mother. We buy apples, rice and fish. The apples are cheap, but the fish is expensive.",
+      "My mother talks to the seller. He is very kind and gives us a small bag of tomatoes for free. We say thank you and go home."
+    ],
+    "translation": [
+      "اليوم هو السبت. أذهب إلى السوق مع أمي. نشتري تفاحاً وأرزاً وسمكاً. التفاح رخيص لكن السمك غالٍ.",
+      "تتحدث أمي مع البائع. هو لطيف جداً ويعطينا كيساً صغيراً من الطماطم مجاناً. نشكره ونعود إلى البيت."
+    ],
+    "vocab": [
+      {
+        "w": "seller",
+        "ar": "البائع"
+      },
+      {
+        "w": "tomatoes",
+        "ar": "الطماطم",
+        "forms": [
+          "tomato"
+        ]
+      },
+      {
+        "w": "free",
+        "ar": "مجاناً"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Who goes to the market with the writer?",
+        "options": [
+          "The writer's father",
+          "The writer's mother",
+          "A teacher",
+          "A friend"
+        ],
+        "answer": 1,
+        "why": "يقول النص: with my mother."
+      },
+      {
+        "type": "mcq",
+        "q": "Which thing is expensive?",
+        "options": [
+          "The apples",
+          "The rice",
+          "The fish",
+          "The tomatoes"
+        ],
+        "answer": 2,
+        "why": "يقول النص إن السمك غالٍ."
+      },
+      {
+        "type": "mcq",
+        "q": "What does the seller give them for free?",
+        "options": [
+          "Apples",
+          "Rice",
+          "Fish",
+          "Tomatoes"
+        ],
+        "answer": 3,
+        "why": "يعطيهم كيساً صغيراً من الطماطم مجاناً."
+      },
+      {
+        "type": "mcq",
+        "q": "The seller is unkind.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "why": "النص يقول إنه لطيف جداً."
+      }
+    ]
+  },
+  {
+    "id": "p13-r-a1-market",
+    "level": "A1",
+    "order": 4,
+    "title": "At the Market",
+    "titleAr": "في السوق",
+    "minutes": 1,
+    "text": [
+      "On Saturday, Lina goes to the market with her father. They need tomatoes, bread, eggs and apples. The market is busy, but the sellers are friendly.",
+      "Lina asks for a kilo of apples. Her father pays for the food, and they put everything in two bags. They walk home and make lunch together."
+    ],
+    "translation": [
+      "يوم السبت، تذهب لينا إلى السوق مع والدها. يحتاجان إلى الطماطم والخبز والبيض والتفاح. السوق مزدحم، لكن الباعة لطفاء.",
+      "تطلب لينا كيلوغراماً من التفاح. يدفع والدها ثمن الطعام، ويضعان كل شيء في كيسين. يعودان إلى المنزل مشياً ويعدان الغداء معاً."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What day does Lina go to the market?",
+        "options": [
+          "Monday",
+          "Saturday",
+          "Friday"
+        ],
+        "answer": 1,
+        "why": "يذكر النص يوم السبت."
+      },
+      {
+        "type": "mcq",
+        "q": "What does Lina ask for?",
+        "options": [
+          "A kilo of apples",
+          "Two bags",
+          "A loaf of bread"
+        ],
+        "answer": 0,
+        "why": "طلبت كيلوغراماً من التفاح."
+      },
+      {
+        "type": "mcq",
+        "q": "How do they go home?",
+        "options": [
+          "By bus",
+          "By car",
+          "On foot"
+        ],
+        "answer": 2,
+        "why": "يقول النص إنهما يمشيان إلى المنزل."
+      }
+    ]
+  },
+  {
+    "id": "r-a1-p14-a-simple-shopping-trip",
+    "level": "A1",
+    "order": 5,
+    "title": "A Simple Shopping Trip",
+    "titleAr": "رحلة تسوق بسيطة",
+    "minutes": 2,
+    "text": [
+      "I need a new shirt, so I go to a small shop near my home. The shop opens at nine. I look at the blue and white shirts. The blue shirt is nice, but it is too small.",
+      "The shop assistant gives me a larger size. I try it on, and it fits well. I pay by card and take the receipt. I am happy because the shirt is comfortable and not expensive."
+    ],
+    "translation": [
+      "أحتاج إلى قميص جديد، لذلك أذهب إلى متجر صغير بالقرب من منزلي. يفتح المتجر في التاسعة. أنظر إلى القمصان الزرقاء والبيضاء. القميص الأزرق جميل، لكنه صغير جداً.",
+      "يعطيني مساعد المتجر مقاساً أكبر. أجربه، فيكون مناسباً لي. أدفع بالبطاقة وآخذ الإيصال. أنا سعيد لأن القميص مريح وليس غالي الثمن."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Where is the shop?",
+        "options": [
+          "Near the writer’s home",
+          "At the airport",
+          "Inside a school"
+        ],
+        "answer": 0,
+        "why": "يقول النص إن المتجر قريب من المنزل."
+      },
+      {
+        "type": "mcq",
+        "q": "Why does the writer choose a larger shirt?",
+        "options": [
+          "The first one is too small",
+          "It is cheaper",
+          "The assistant asks him to"
+        ],
+        "answer": 0,
+        "why": "القميص الأول كان صغيراً جداً."
+      },
+      {
+        "type": "mcq",
+        "q": "How does the writer pay?",
+        "options": [
+          "In cash",
+          "By card",
+          "By phone call"
+        ],
+        "answer": 1,
+        "why": "النص يذكر أنه دفع بالبطاقة."
+      }
+    ]
+  }
+]

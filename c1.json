@@ -1,0 +1,728 @@
+[
+  {
+    "id": "r-c1-choice",
+    "level": "C1",
+    "order": 1,
+    "title": "Too Many Choices?",
+    "titleAr": "هل الخيارات كثيرة جداً؟",
+    "minutes": 3,
+    "text": [
+      "Modern consumers are offered an unprecedented range of choices, from breakfast cereals to pension plans. Intuitively, more options should lead to greater satisfaction, since each person can find something that matches their preferences precisely.",
+      "Yet a growing body of research suggests the opposite. When faced with too many alternatives, people tend to postpone decisions, or to choose and then doubt their choice. The more possibilities one rejects, the more one imagines what might have been, and this regret can undermine enjoyment of even an excellent outcome.",
+      "This does not mean that choice is harmful in itself. Rather, it implies that the quality of decision-making depends on how options are presented. Curated selections, sensible defaults and clear criteria can spare people from the exhausting task of comparing every possibility, while still preserving their autonomy."
+    ],
+    "translation": [
+      "يُعرَض على المستهلكين اليوم نطاق غير مسبوق من الخيارات، من رقائق الإفطار إلى خطط التقاعد. وبحسب البديهة، ينبغي أن يؤدي تعدد الخيارات إلى رضا أكبر، إذ يستطيع كل شخص أن يجد ما يطابق تفضيلاته بدقة.",
+      "غير أن مجموعة متزايدة من الأبحاث تشير إلى العكس. فعندما يواجه الناس بدائل كثيرة جداً، يميلون إلى تأجيل القرارات، أو إلى الاختيار ثم الشك في اختيارهم. وكلما رفض المرء إمكانيات أكثر، تخيّل أكثر ما كان يمكن أن يحدث، وقد يقوّض هذا الندم الاستمتاع حتى بنتيجة ممتازة.",
+      "هذا لا يعني أن الاختيار ضار بحد ذاته. بل يعني أن جودة اتخاذ القرار تعتمد على طريقة عرض الخيارات. فالمجموعات المنتقاة والإعدادات الافتراضية المعقولة والمعايير الواضحة يمكن أن توفّر على الناس عناء مقارنة كل الاحتمالات، مع الحفاظ على استقلاليتهم."
+    ],
+    "vocab": [
+      {
+        "w": "unprecedented",
+        "ar": "غير مسبوق"
+      },
+      {
+        "w": "intuitively",
+        "ar": "بحسب البديهة"
+      },
+      {
+        "w": "postpone",
+        "ar": "يؤجّل"
+      },
+      {
+        "w": "regret",
+        "ar": "ندم"
+      },
+      {
+        "w": "curated",
+        "ar": "منتقى بعناية"
+      },
+      {
+        "w": "autonomy",
+        "ar": "استقلالية"
+      },
+      {
+        "w": "outcome",
+        "ar": "نتيجة"
+      },
+      {
+        "w": "criteria",
+        "ar": "معايير"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What does intuition suggest about choice?",
+        "options": [
+          "More options mean more satisfaction",
+          "Choice is harmful",
+          "Options should be limited",
+          "People dislike variety"
+        ],
+        "answer": 0,
+        "why": "يقول النص إن البديهة تفترض أن تعدد الخيارات يزيد الرضا."
+      },
+      {
+        "type": "mcq",
+        "q": "What often happens when there are too many alternatives?",
+        "options": [
+          "People decide faster",
+          "People postpone or doubt decisions",
+          "People refuse to shop",
+          "People pick the cheapest"
+        ],
+        "answer": 1,
+        "why": "يميل الناس إلى تأجيل القرار أو الشك فيه."
+      },
+      {
+        "type": "mcq",
+        "q": "What can regret do?",
+        "options": [
+          "Increase choice",
+          "Reduce enjoyment of a good outcome",
+          "Improve memory",
+          "Make people save money"
+        ],
+        "answer": 1,
+        "why": "يقول النص إن الندم قد يقوّض الاستمتاع بنتيجة ممتازة."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the writer's overall conclusion?",
+        "options": [
+          "Choice should be abolished",
+          "How options are presented matters",
+          "Defaults are always bad",
+          "Research is unreliable"
+        ],
+        "answer": 1,
+        "why": "الخلاصة: جودة القرار تعتمد على طريقة عرض الخيارات."
+      }
+    ]
+  },
+  {
+    "id": "r-p11-c1-measuring-success",
+    "level": "C1",
+    "order": 99,
+    "title": "What Do We Mean by Success?",
+    "titleAr": "ماذا نعني بالنجاح؟",
+    "minutes": 4,
+    "text": [
+      "Public discussions of success often rely on visible indicators: income, professional titles, possessions and social recognition. Such measures are convenient because they can be compared, but their convenience should not be mistaken for completeness.",
+      "A person may achieve considerable financial security while experiencing little autonomy or meaning in daily work. Another may choose a less prestigious occupation because it offers time for family, intellectual interests or community involvement. Neither choice can be evaluated accurately without understanding the values behind it.",
+      "This does not make measurable outcomes irrelevant. Income and stability shape real opportunities, and ignoring them can romanticise insecurity. A more rigorous account of success therefore combines external conditions with subjective purpose. It asks not only what someone has achieved, but also whether those achievements support a life the person has reason to value."
+    ],
+    "translation": [
+      "غالباً ما تعتمد النقاشات العامة حول النجاح على مؤشرات ظاهرة: الدخل، والألقاب المهنية، والممتلكات، والتقدير الاجتماعي. وهذه المقاييس مريحة لأنها قابلة للمقارنة، لكن سهولة استخدامها لا ينبغي أن تُفهم على أنها شاملة.",
+      "قد يحقق شخص أمناً مالياً كبيراً بينما يشعر بقليل من الاستقلالية أو المعنى في عمله اليومي. وقد يختار شخص آخر مهنة أقل وجاهة لأنها تمنحه وقتاً للعائلة أو للاهتمامات الفكرية أو للمشاركة المجتمعية. ولا يمكن تقييم أي من الخيارين بدقة دون فهم القيم التي تقف وراءه.",
+      "هذا لا يجعل النتائج القابلة للقياس غير مهمة. فالدخل والاستقرار يشكلان فرصاً حقيقية، وتجاهلهما قد يجمّل انعدام الأمان. لذلك يجمع التصور الأكثر دقة للنجاح بين الظروف الخارجية والغاية الذاتية. فهو لا يسأل فقط عما حققه المرء، بل أيضاً عما إذا كانت إنجازاته تدعم حياة يرى أنها تستحق أن تُعاش."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main idea of the text?",
+        "options": [
+          "What Do We Mean by Success?",
+          "A historical war",
+          "A scientific experiment",
+          "A travel advertisement"
+        ],
+        "answer": 0,
+        "why": "العنوان والفقرات توضح الفكرة الرئيسية للنص."
+      },
+      {
+        "type": "mcq",
+        "q": "Which statement is supported by the text?",
+        "options": [
+          "The events have no consequences.",
+          "The text presents a practical lesson and supporting details.",
+          "The writer gives no explanation.",
+          "All people made the same choice."
+        ],
+        "answer": 1,
+        "why": "النص يقدم فكرة رئيسية ويدعمها بتفاصيل واضحة."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the best reading strategy for this text?",
+        "options": [
+          "Ignore the topic.",
+          "Translate every word before reading.",
+          "Identify the main idea and use context for unfamiliar words.",
+          "Read only the final sentence."
+        ],
+        "answer": 2,
+        "why": "فهم الفكرة العامة واستعمال السياق يساعدان على القراءة الفعالة."
+      }
+    ]
+  },
+  {
+    "id": "p12-r-c1-data-decisions",
+    "level": "C1",
+    "order": 30,
+    "title": "The Limits of Data-Driven Decisions",
+    "titleAr": "حدود القرارات المعتمدة على البيانات",
+    "minutes": 5,
+    "text": [
+      "Organisations increasingly rely on data to guide decisions. Quantitative evidence can reveal patterns that intuition alone may overlook, and it can make assumptions easier to test. Yet data does not interpret itself. The questions selected, the categories used and the information excluded all influence the conclusions.",
+      "A further risk arises when a measurable indicator becomes a substitute for the goal it was designed to represent. If a school focuses exclusively on test scores, for example, it may neglect curiosity, collaboration and long-term understanding. The indicator remains useful, but its limitations must be acknowledged.",
+      "Sound judgement therefore combines evidence with context. Decision-makers should ask where the data came from, whose experience is missing and what alternative explanations exist. The aim is not to reject measurement, but to use it critically and proportionately."
+    ],
+    "translation": [
+      "تعتمد المؤسسات بشكل متزايد على البيانات لتوجيه القرارات. فقد تكشف الأدلة الكمية أنماطاً قد لا يلاحظها الحدس وحده، كما تجعل اختبار الافتراضات أسهل. لكن البيانات لا تفسر نفسها بنفسها؛ فالأسئلة المختارة والفئات المستخدمة والمعلومات المستبعدة تؤثر جميعها في الاستنتاجات.",
+      "ينشأ خطر إضافي عندما يصبح مؤشر قابل للقياس بديلاً عن الهدف الذي صُمم لتمثيله. فإذا ركزت مدرسة حصرياً على نتائج الاختبارات، فقد تهمل الفضول والتعاون والفهم طويل الأمد. يظل المؤشر مفيداً، لكن يجب الاعتراف بحدوده.",
+      "لذلك يجمع الحكم السليم بين الأدلة والسياق. وينبغي لصناع القرار أن يسألوا عن مصدر البيانات، وعن التجارب الغائبة، وعن التفسيرات البديلة الممكنة. ليس الهدف رفض القياس، بل استخدامه بصورة نقدية ومتناسبة."
+    ],
+    "vocab": [
+      {
+        "w": "quantitative",
+        "ar": "كمي"
+      },
+      {
+        "w": "intuition",
+        "ar": "حدس"
+      },
+      {
+        "w": "indicator",
+        "ar": "مؤشر"
+      },
+      {
+        "w": "proportionately",
+        "ar": "بشكل متناسب"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the central argument of the text?",
+        "options": [
+          "Data should replace judgement",
+          "Data is useful but must be interpreted critically",
+          "Intuition is always more accurate",
+          "Measurement should be abandoned"
+        ],
+        "answer": 1,
+        "why": "النص يدافع عن استخدام البيانات مع فهم حدودها وسياقها."
+      },
+      {
+        "type": "mcq",
+        "q": "What happens when an indicator replaces its goal?",
+        "options": [
+          "The wider goal may be neglected",
+          "Data becomes unnecessary",
+          "All decisions improve",
+          "The indicator becomes objective"
+        ],
+        "answer": 0,
+        "why": "قد تهمل الجوانب التي لا يقيسها المؤشر."
+      },
+      {
+        "type": "mcq",
+        "q": "What does the author recommend?",
+        "options": [
+          "Rejecting quantitative evidence",
+          "Using data without questions",
+          "Combining evidence with context",
+          "Selecting only convenient results"
+        ],
+        "answer": 2,
+        "why": "الخلاصة هي الجمع بين الأدلة والسياق."
+      }
+    ]
+  },
+  {
+    "id": "p13-r-c1-attention",
+    "level": "C1",
+    "order": 100,
+    "title": "The Economics of Attention",
+    "titleAr": "اقتصاد الانتباه",
+    "minutes": 3,
+    "text": [
+      "In a digital environment saturated with notifications, recommendations and endless feeds, attention has become a scarce resource. Platforms compete not merely to provide information but to occupy as much of a user’s time as possible. This creates an asymmetry: the service may be free in monetary terms, while the user pays through attention and behavioural data.",
+      "The consequences are not uniformly negative. Digital tools can make knowledge accessible, connect distant communities and support specialised interests. Nevertheless, design choices such as automatic playback and unpredictable rewards can encourage habitual checking, making deliberate disengagement difficult.",
+      "A more balanced relationship with technology requires both individual and institutional responses. Individuals can establish boundaries, disable unnecessary alerts and choose specific times for online activity. Designers and regulators, meanwhile, can demand clearer controls and greater transparency about data practices. The objective is not to reject technology, but to ensure that convenience does not quietly undermine autonomy."
+    ],
+    "translation": [
+      "في بيئة رقمية مشبعة بالإشعارات والتوصيات والتدفقات التي لا تنتهي، أصبح الانتباه مورداً نادراً. لا تتنافس المنصات على تقديم المعلومات فحسب، بل تسعى أيضاً إلى شغل أكبر قدر ممكن من وقت المستخدم. وينشأ عن ذلك اختلال في التوازن: فقد تكون الخدمة مجانية من الناحية المالية، بينما يدفع المستخدم من انتباهه وبياناته السلوكية.",
+      "ليست النتائج سلبية بالكامل. فالأدوات الرقمية تتيح المعرفة، وتربط المجتمعات المتباعدة، وتدعم الاهتمامات المتخصصة. ومع ذلك، قد تشجع خيارات التصميم مثل التشغيل التلقائي والمكافآت غير المتوقعة على التحقق المتكرر، مما يجعل الانفصال المتعمد أمراً صعباً.",
+      "تتطلب العلاقة الأكثر توازناً مع التكنولوجيا استجابات فردية ومؤسسية. يمكن للأفراد وضع حدود، وتعطيل التنبيهات غير الضرورية، وتحديد أوقات معينة للنشاط عبر الإنترنت. وفي المقابل، يستطيع المصممون والجهات التنظيمية المطالبة بضوابط أوضح وشفافية أكبر بشأن ممارسات البيانات. والهدف ليس رفض التكنولوجيا، بل ضمان ألا تقوض الراحة الاستقلالية بهدوء."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the central argument of the first paragraph?",
+        "options": [
+          "Attention is unlimited",
+          "Platforms compete for users’ attention",
+          "Digital services always cost money"
+        ],
+        "answer": 1,
+        "why": "الفقرة تشرح تنافس المنصات على وقت وانتباه المستخدم."
+      },
+      {
+        "type": "mcq",
+        "q": "Which design feature is mentioned as encouraging habitual checking?",
+        "options": [
+          "Printed manuals",
+          "Automatic playback",
+          "Offline dictionaries"
+        ],
+        "answer": 1,
+        "why": "التشغيل التلقائي والمكافآت غير المتوقعة أمثلة واردة."
+      },
+      {
+        "type": "mcq",
+        "q": "What does the writer recommend?",
+        "options": [
+          "Reject all technology",
+          "Rely only on individual discipline",
+          "Combine personal boundaries with institutional transparency"
+        ],
+        "answer": 2,
+        "why": "الخاتمة تقترح حلولاً فردية ومؤسسية."
+      }
+    ]
+  },
+  {
+    "id": "r-c1-p14-the-hidden-cost-of-convenience",
+    "level": "C1",
+    "order": 101,
+    "title": "The Hidden Cost of Convenience",
+    "titleAr": "التكلفة الخفية للراحة",
+    "minutes": 3,
+    "text": [
+      "Digital services promise to remove friction from everyday life. A few taps can arrange transport, deliver a meal, or renew a subscription. Yet convenience can obscure the decisions taking place behind the interface: what data is collected, which options are promoted, and how recurring costs accumulate.",
+      "This does not mean that convenience should be rejected. Rather, users benefit from understanding its trade-offs. Reviewing permissions, comparing alternatives, and checking recurring payments are modest habits that preserve autonomy. The central question is not whether technology makes life easier, but whether the ease is worth its less visible costs."
+    ],
+    "translation": [
+      "تَعِد الخدمات الرقمية بإزالة التعقيد من الحياة اليومية. فبضع نقرات تكفي لطلب وسيلة نقل أو توصيل وجبة أو تجديد اشتراك. لكن الراحة قد تخفي القرارات التي تحدث خلف الواجهة: ما البيانات التي تُجمع، وما الخيارات التي يجري الترويج لها، وكيف تتراكم التكاليف المتكررة.",
+      "لا يعني هذا ضرورة رفض الراحة. بل يستفيد المستخدمون من فهم المقايضات المرتبطة بها. فمراجعة الأذونات، ومقارنة البدائل، والتحقق من المدفوعات المتكررة عادات بسيطة تحافظ على الاستقلالية. والسؤال الأساسي ليس هل تجعل التكنولوجيا الحياة أسهل، بل هل تستحق هذه السهولة تكاليفها الأقل وضوحاً."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What can convenience obscure?",
+        "options": [
+          "The decisions behind the interface",
+          "The colour of a screen",
+          "The user’s age"
+        ],
+        "answer": 0,
+        "why": "قد تخفي القرارات المتعلقة بالبيانات والخيارات والتكاليف."
+      },
+      {
+        "type": "mcq",
+        "q": "Which habit can preserve autonomy?",
+        "options": [
+          "Ignoring subscriptions",
+          "Reviewing permissions",
+          "Accepting every option"
+        ],
+        "answer": 1,
+        "why": "مراجعة الأذونات من العادات المقترحة."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the central question?",
+        "options": [
+          "Whether all technology is harmful",
+          "Whether ease is worth its hidden costs",
+          "Whether people should stop shopping"
+        ],
+        "answer": 1,
+        "why": "السؤال هو هل تستحق السهولة تكاليفها الخفية."
+      }
+    ]
+  },
+  {
+    "id": "r-c1-p15-extra-5",
+    "level": "C1",
+    "order": 145,
+    "title": "Institutions and Public Trust",
+    "titleAr": "المؤسسات والثقة العامة",
+    "minutes": 3,
+    "text": [
+      "Public trust is difficult to establish and easy to damage. Institutions may publish policies and performance figures, but information alone does not guarantee confidence. People also judge whether decisions are consistent, whether explanations are accessible and whether mistakes are acknowledged.",
+      "Accountability requires more than formal procedures. It depends on meaningful opportunities to question decisions and on evidence that concerns lead to action. Trust grows when institutions demonstrate competence and fairness over time, rather than relying on occasional statements of good intention."
+    ],
+    "translation": [
+      "يصعب بناء الثقة العامة ويسهل الإضرار بها. قد تنشر المؤسسات السياسات وأرقام الأداء، لكن المعلومات وحدها لا تضمن الثقة. فالناس يحكمون أيضاً على مدى اتساق القرارات، ووضوح التفسيرات، والاعتراف بالأخطاء.",
+      "تتطلب المساءلة أكثر من إجراءات شكلية؛ فهي تعتمد على فرص حقيقية لمساءلة القرارات وعلى وجود أدلة تثبت أن المخاوف تؤدي إلى إجراءات. وتنمو الثقة عندما تظهر المؤسسات الكفاءة والإنصاف بمرور الوقت، بدلاً من الاعتماد على تصريحات متفرقة عن حسن النية."
+    ],
+    "vocab": [],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of the text?",
+        "options": [
+          "Institutions and Public Trust",
+          "To describe a fictional character",
+          "To list unrelated facts"
+        ],
+        "answer": 0,
+        "why": "يعبر العنوان ومحتوى الفقرات عن الفكرة الأساسية."
+      },
+      {
+        "type": "mcq",
+        "q": "Which statement best reflects the text?",
+        "options": [
+          "Careful and informed action matters",
+          "There is never a need to plan",
+          "One simple rule solves every problem"
+        ],
+        "answer": 0,
+        "why": "يركز النص على أهمية التصرف الواعي."
+      },
+      {
+        "type": "mcq",
+        "q": "What can the reader reasonably conclude?",
+        "options": [
+          "The issue requires attention to context",
+          "The issue has no consequences",
+          "The text rejects all change"
+        ],
+        "answer": 0,
+        "why": "الاستنتاج مرتبط بالأفكار المطروحة في النص."
+      }
+    ]
+  },
+  {
+    "id": "c1-p16-personal-finance",
+    "level": "C1",
+    "order": 7,
+    "title": "The Psychology of Saving",
+    "titleAr": "سيكولوجية الادخار",
+    "minutes": 4,
+    "text": [
+      "Saving money is often described as a mathematical task: income minus expenses. In practice, behaviour matters just as much as arithmetic. People may understand the value of saving and still spend impulsively when they feel stressed, tired or socially pressured.",
+      "A useful system reduces the need for constant willpower. An automatic transfer on payday, a clear emergency fund and a realistic spending limit turn an intention into a routine. Small, repeated decisions can become more reliable than occasional dramatic efforts.",
+      "The purpose of a budget is not to eliminate enjoyment. It is to make trade-offs visible. When people know what they are choosing and why, they can protect long-term priorities without treating every purchase as a moral failure."
+    ],
+    "translation": [
+      "غالباً ما يوصف ادخار المال بأنه مهمة حسابية: الدخل ناقص النفقات. لكن السلوك في الواقع لا يقل أهمية عن الحساب. فقد يفهم الناس قيمة الادخار، ومع ذلك ينفقون باندفاع عندما يشعرون بالتوتر أو التعب أو الضغط الاجتماعي.",
+      "يقلل النظام المفيد الحاجة إلى الاعتماد المستمر على قوة الإرادة. فتحويل تلقائي للمال يوم الراتب، وصندوق واضح للطوارئ، وحد واقعي للإنفاق، كلها تحوّل النية إلى عادة. وقد تصبح القرارات الصغيرة والمتكررة أكثر موثوقية من الجهود الكبيرة المتقطعة.",
+      "ليس الهدف من الميزانية إلغاء المتعة، بل جعل المفاضلات واضحة. فعندما يعرف الناس ما الذي يختارونه ولماذا، يستطيعون حماية أولوياتهم طويلة الأمد دون اعتبار كل عملية شراء فشلاً أخلاقياً."
+    ],
+    "vocab": [
+      {
+        "w": "impulsively",
+        "ar": "باندفاع"
+      },
+      {
+        "w": "willpower",
+        "ar": "قوة الإرادة"
+      },
+      {
+        "w": "trade-off",
+        "ar": "مفاضلة"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the central idea of the text?",
+        "options": [
+          "A single factor explains the issue",
+          "The issue requires several connected considerations",
+          "The issue has no practical solution"
+        ],
+        "answer": 1,
+        "why": "يعرض النص عدة عوامل مترابطة، وليس سبباً واحداً."
+      },
+      {
+        "type": "mcq",
+        "q": "Which approach does the text support?",
+        "options": [
+          "A simple short-term response",
+          "A balanced and informed approach",
+          "Ignoring individual circumstances"
+        ],
+        "answer": 1,
+        "why": "يدعو النص إلى حل متوازن قائم على الفهم والمعطيات."
+      },
+      {
+        "type": "mcq",
+        "q": "What does the final paragraph emphasise?",
+        "options": [
+          "The importance of implementation and responsibility",
+          "The need to avoid planning",
+          "The superiority of one universal answer"
+        ],
+        "answer": 0,
+        "why": "تؤكد الفقرة الأخيرة أهمية التطبيق وتحمل المسؤولية."
+      }
+    ]
+  },
+  {
+    "id": "c1-p16-public-transport",
+    "level": "C1",
+    "order": 8,
+    "title": "Why Public Transport Matters",
+    "titleAr": "أهمية النقل العمومي",
+    "minutes": 4,
+    "text": [
+      "A reliable public transport network does more than move passengers. It connects people to education, employment and essential services, particularly when housing costs push workers away from city centres.",
+      "However, adding buses or trains is not enough. Routes must reflect where people live and work, services must be frequent, and stations must be safe and accessible. Poor coordination can make a theoretically cheap journey expensive in time.",
+      "Investment decisions should therefore consider the whole journey rather than the vehicle alone. A system succeeds when it is dependable, affordable and useful to people with different mobility needs."
+    ],
+    "translation": [
+      "لا تقتصر وظيفة شبكة النقل العمومي الموثوقة على نقل الركاب، بل تربط الناس بالتعليم والعمل والخدمات الأساسية، خصوصاً عندما تدفع تكاليف السكن المرتفعة العمال إلى العيش بعيداً عن مراكز المدن.",
+      "لكن إضافة الحافلات أو القطارات لا تكفي. ينبغي أن تعكس المسارات أماكن سكن الناس وعملهم، وأن تكون الرحلات متكررة والمحطات آمنة ومتاحة للجميع. وقد يجعل ضعف التنسيق رحلة تبدو رخيصة مكلفة من حيث الوقت.",
+      "لذلك ينبغي أن تراعي قرارات الاستثمار الرحلة كاملة، لا وسيلة النقل وحدها. وينجح النظام عندما يكون موثوقاً وميسور التكلفة ومفيداً للأشخاص ذوي احتياجات التنقل المختلفة."
+    ],
+    "vocab": [
+      {
+        "w": "accessible",
+        "ar": "متاح"
+      },
+      {
+        "w": "dependable",
+        "ar": "موثوق"
+      },
+      {
+        "w": "coordination",
+        "ar": "تنسيق"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the central idea of the text?",
+        "options": [
+          "A single factor explains the issue",
+          "The issue requires several connected considerations",
+          "The issue has no practical solution"
+        ],
+        "answer": 1,
+        "why": "يعرض النص عدة عوامل مترابطة، وليس سبباً واحداً."
+      },
+      {
+        "type": "mcq",
+        "q": "Which approach does the text support?",
+        "options": [
+          "A simple short-term response",
+          "A balanced and informed approach",
+          "Ignoring individual circumstances"
+        ],
+        "answer": 1,
+        "why": "يدعو النص إلى حل متوازن قائم على الفهم والمعطيات."
+      },
+      {
+        "type": "mcq",
+        "q": "What does the final paragraph emphasise?",
+        "options": [
+          "The importance of implementation and responsibility",
+          "The need to avoid planning",
+          "The superiority of one universal answer"
+        ],
+        "answer": 0,
+        "why": "تؤكد الفقرة الأخيرة أهمية التطبيق وتحمل المسؤولية."
+      }
+    ]
+  },
+  {
+    "id": "c1-p16-digital-privacy",
+    "level": "C1",
+    "order": 9,
+    "title": "The Price of Convenience Online",
+    "titleAr": "ثمن الراحة في العالم الرقمي",
+    "minutes": 4,
+    "text": [
+      "Digital services make everyday tasks faster, but convenience often depends on collecting personal data. A location feature, for example, may improve recommendations while also revealing patterns about a person’s routines.",
+      "The central issue is not that all data collection is harmful. It is whether users understand what is collected, how long it is retained and who can access it. Consent becomes weak when important information is hidden in lengthy terms or when refusing means losing a basic service.",
+      "Better privacy practices combine clear explanations, limited collection and meaningful choices. Convenience and privacy are not necessarily opposites, but balancing them requires accountability from service providers."
+    ],
+    "translation": [
+      "تجعل الخدمات الرقمية المهام اليومية أسرع، لكن الراحة تعتمد غالباً على جمع البيانات الشخصية. فميزة تحديد الموقع، مثلاً، قد تحسن التوصيات، لكنها قد تكشف أيضاً أنماطاً من روتين الشخص.",
+      "لا تتمثل القضية الأساسية في أن كل جمع للبيانات ضار، بل في ما إذا كان المستخدمون يفهمون ما يُجمع، ومدة الاحتفاظ به، والجهات التي يمكنها الوصول إليه. وتصبح الموافقة ضعيفة عندما تُخفى المعلومات المهمة داخل شروط طويلة أو عندما يؤدي الرفض إلى فقدان خدمة أساسية.",
+      "تجمع ممارسات الخصوصية الأفضل بين الشرح الواضح وتقليل البيانات والخيارات الحقيقية. فالراحة والخصوصية ليستا بالضرورة متعارضتين، لكن التوازن بينهما يتطلب مساءلة مقدمي الخدمات."
+    ],
+    "vocab": [
+      {
+        "w": "retained",
+        "ar": "يُحتفظ بها"
+      },
+      {
+        "w": "consent",
+        "ar": "موافقة"
+      },
+      {
+        "w": "accountability",
+        "ar": "مساءلة"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the central idea of the text?",
+        "options": [
+          "A single factor explains the issue",
+          "The issue requires several connected considerations",
+          "The issue has no practical solution"
+        ],
+        "answer": 1,
+        "why": "يعرض النص عدة عوامل مترابطة، وليس سبباً واحداً."
+      },
+      {
+        "type": "mcq",
+        "q": "Which approach does the text support?",
+        "options": [
+          "A simple short-term response",
+          "A balanced and informed approach",
+          "Ignoring individual circumstances"
+        ],
+        "answer": 1,
+        "why": "يدعو النص إلى حل متوازن قائم على الفهم والمعطيات."
+      },
+      {
+        "type": "mcq",
+        "q": "What does the final paragraph emphasise?",
+        "options": [
+          "The importance of implementation and responsibility",
+          "The need to avoid planning",
+          "The superiority of one universal answer"
+        ],
+        "answer": 0,
+        "why": "تؤكد الفقرة الأخيرة أهمية التطبيق وتحمل المسؤولية."
+      }
+    ]
+  },
+  {
+    "id": "c1-p16-workplace-feedback",
+    "level": "C1",
+    "order": 10,
+    "title": "Feedback That Improves Performance",
+    "titleAr": "ملاحظات ترفع جودة الأداء",
+    "minutes": 4,
+    "text": [
+      "In effective organisations, feedback is treated as information for improvement rather than a personal attack. Specific observations are more useful than vague judgments because they identify behaviour that can actually be changed.",
+      "Timing and trust matter. Feedback delivered long after an event may lose relevance, while criticism delivered publicly can create defensiveness. A private conversation that describes the situation, its impact and a practical next step is usually more productive.",
+      "Receiving feedback is also a skill. Asking for an example, checking one’s understanding and agreeing on a measurable action can turn an uncomfortable exchange into professional development."
+    ],
+    "translation": [
+      "في المؤسسات الفعالة، تُعامل الملاحظات باعتبارها معلومات للتحسين لا هجوماً شخصياً. وتكون الملاحظات المحددة أكثر فائدة من الأحكام الغامضة لأنها تحدد سلوكاً يمكن تغييره فعلياً.",
+      "للتوقيت والثقة أهمية. فقد تفقد الملاحظات المقدمة بعد وقت طويل صلتها بالموضوع، بينما قد يؤدي النقد العلني إلى اتخاذ موقف دفاعي. وغالباً ما يكون الحوار الخاص الذي يصف الموقف وأثره والخطوة العملية التالية أكثر إنتاجية.",
+      "كما أن تلقي الملاحظات مهارة بحد ذاته. فطلب مثال، والتحقق من الفهم، والاتفاق على إجراء قابل للقياس، يمكن أن يحول نقاشاً غير مريح إلى تطور مهني."
+    ],
+    "vocab": [
+      {
+        "w": "defensiveness",
+        "ar": "اتخاذ موقف دفاعي"
+      },
+      {
+        "w": "measurable",
+        "ar": "قابل للقياس"
+      },
+      {
+        "w": "relevance",
+        "ar": "صلة بالموضوع"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the central idea of the text?",
+        "options": [
+          "A single factor explains the issue",
+          "The issue requires several connected considerations",
+          "The issue has no practical solution"
+        ],
+        "answer": 1,
+        "why": "يعرض النص عدة عوامل مترابطة، وليس سبباً واحداً."
+      },
+      {
+        "type": "mcq",
+        "q": "Which approach does the text support?",
+        "options": [
+          "A simple short-term response",
+          "A balanced and informed approach",
+          "Ignoring individual circumstances"
+        ],
+        "answer": 1,
+        "why": "يدعو النص إلى حل متوازن قائم على الفهم والمعطيات."
+      },
+      {
+        "type": "mcq",
+        "q": "What does the final paragraph emphasise?",
+        "options": [
+          "The importance of implementation and responsibility",
+          "The need to avoid planning",
+          "The superiority of one universal answer"
+        ],
+        "answer": 0,
+        "why": "تؤكد الفقرة الأخيرة أهمية التطبيق وتحمل المسؤولية."
+      }
+    ]
+  },
+  {
+    "id": "c1-p16-water-management",
+    "level": "C1",
+    "order": 11,
+    "title": "Managing Water in a Changing Climate",
+    "titleAr": "تدبير المياه في مناخ متغير",
+    "minutes": 4,
+    "text": [
+      "Water scarcity is not determined by rainfall alone. Infrastructure, agricultural choices, household consumption and the condition of local ecosystems all influence how much usable water is available.",
+      "Reducing waste can help, but efficiency measures must be designed carefully. If farmers use cheaper irrigation technology to expand cultivated areas, total consumption may not fall. This is sometimes called the rebound effect.",
+      "Long-term water security requires reliable data, maintenance, fair allocation and public participation. Technical solutions are essential, yet institutions must decide how costs and limited supplies are shared."
+    ],
+    "translation": [
+      "لا يتحدد نقص المياه بالتساقطات وحدها. فالبنية التحتية والاختيارات الزراعية واستهلاك الأسر وحالة الأنظمة البيئية المحلية، كلها تؤثر في كمية المياه الصالحة للاستعمال.",
+      "يمكن أن يساعد تقليل الهدر، لكن ينبغي تصميم إجراءات الكفاءة بعناية. فإذا استخدم المزارعون تقنية ري أقل تكلفة لتوسيع المساحات المزروعة، فقد لا ينخفض الاستهلاك الإجمالي. ويُسمى ذلك أحياناً أثر الارتداد.",
+      "يتطلب الأمن المائي على المدى الطويل بيانات موثوقة وصيانة وتوزيعاً عادلاً ومشاركة عامة. فالحلول التقنية ضرورية، لكن المؤسسات هي التي تقرر كيفية تقاسم التكاليف والإمدادات المحدودة."
+    ],
+    "vocab": [
+      {
+        "w": "scarcity",
+        "ar": "ندرة"
+      },
+      {
+        "w": "irrigation",
+        "ar": "ري"
+      },
+      {
+        "w": "allocation",
+        "ar": "تخصيص"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is the central idea of the text?",
+        "options": [
+          "A single factor explains the issue",
+          "The issue requires several connected considerations",
+          "The issue has no practical solution"
+        ],
+        "answer": 1,
+        "why": "يعرض النص عدة عوامل مترابطة، وليس سبباً واحداً."
+      },
+      {
+        "type": "mcq",
+        "q": "Which approach does the text support?",
+        "options": [
+          "A simple short-term response",
+          "A balanced and informed approach",
+          "Ignoring individual circumstances"
+        ],
+        "answer": 1,
+        "why": "يدعو النص إلى حل متوازن قائم على الفهم والمعطيات."
+      },
+      {
+        "type": "mcq",
+        "q": "What does the final paragraph emphasise?",
+        "options": [
+          "The importance of implementation and responsibility",
+          "The need to avoid planning",
+          "The superiority of one universal answer"
+        ],
+        "answer": 0,
+        "why": "تؤكد الفقرة الأخيرة أهمية التطبيق وتحمل المسؤولية."
+      }
+    ]
+  }
+]
